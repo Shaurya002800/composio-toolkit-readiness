@@ -6,17 +6,126 @@
 <title>Toolkit Readiness · 100 App Research</title>
 <meta name="description" content="Evidence, buildability and verification across 100 potential Composio toolkit integrations.">
 <style>
-:root{color-scheme:light;--ink:#192439;--muted:#4e5b70;--rule:#d7dfeb;--paper:#f4f7fc;--blue:#1e4acb;--navy:#0b1b3c;--mint:#a9f0d1}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #4e7dff;outline-offset:4px}header{background:var(--navy);color:#edf3ff;padding:1.1rem clamp(1rem,5vw,4rem) 3rem}header a{color:var(--mint)}.wrap{max-width:83rem;margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid #3a4b70}.nav strong,.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.85rem}.nav nav{display:flex;gap:1.2rem;flex-wrap:wrap}.intro{margin:3.5rem 0 2rem;max-width:55rem}.eyebrow{color:var(--mint)}h1{font-size:clamp(2.7rem,7vw,5.3rem);font-weight:680;line-height:.99;letter-spacing:-.055em;margin:.5rem 0 1.15rem}h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;letter-spacing:-.038em;margin:0 0 .75rem}h3{font-size:1.08rem;line-height:1.35;margin:.3rem 0 .5rem}.lead{font-size:1.19rem;color:#dae6ff;max-width:41rem}.metrics,.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}.metric{border-top:2px solid #637bac;padding:.8rem .35rem}.metric strong{font-size:2.25rem;display:block;line-height:1.2;color:var(--mint)}main{padding:0 clamp(1rem,5vw,4rem) 2rem}section{padding:2.8rem 0;border-bottom:1px solid var(--rule)}section:last-child{border:0}.cards{grid-template-columns:repeat(3,1fr);margin:1.4rem 0}.card{background:white;border:1px solid var(--rule);padding:1rem 1.15rem;border-radius:.6rem}.card p{margin:.35rem 0;color:var(--muted)}.bar-row{display:grid;grid-template-columns:minmax(9rem,17rem) 1fr 3rem;gap:.6rem;align-items:center;margin:.47rem 0;font-size:.9rem}.bar{background:#e2e9f8;border-radius:.25rem;height:.6rem}.bar i{background:var(--blue);height:100%;display:block;border-radius:.25rem}.controls{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end;margin:1.25rem 0 .7rem}.controls label{display:grid;gap:.2rem;color:var(--muted);font-size:.88rem}input,select,button{font:inherit;color:var(--ink);background:white;border:1px solid #a7b5cd;border-radius:.35rem;padding:.48rem .7rem;max-width:100%}button{color:var(--blue);cursor:pointer}.tablebox{overflow:auto;max-height:40rem;border:1px solid var(--rule);border-radius:.5rem;background:white}table{border-collapse:separate;border-spacing:0;width:100%;min-width:57rem;font-size:.9rem}td,th{vertical-align:top;text-align:left;padding:.8rem;border-bottom:1px solid #e2e7ef}thead th{position:sticky;top:0;background:#e8eef9;z-index:1}tbody th{min-width:9rem}tbody td:nth-child(5){min-width:11rem}tbody td:nth-child(6){min-width:12rem}small{display:block;color:var(--muted);font-size:.84rem;font-weight:400;margin-top:.3rem}details ul{padding-left:1.1rem;overflow-wrap:anywhere}summary{cursor:pointer;color:var(--blue)}.badge{display:inline-block;border-radius:.3rem;padding:.12rem .42rem;background:#e4ebfa}.pilot{background:#d2f2e4}.outreach{background:#f5dfed}.conditional{background:#fff0cf}.muted{color:var(--muted)}.number{font-size:1.3rem;font-weight:750}pre{background:var(--navy);color:#edf3ff;padding:1rem;border-radius:.4rem;overflow:auto}footer{padding:1rem 0;color:var(--muted)}
-@media(max-width:740px){.cards{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.intro{margin-top:2.4rem}.bar-row{grid-template-columns:minmax(8rem,1.3fr) 1fr 2.4rem}.controls input{width:100%}}@media print{.tablebox{max-height:none;overflow:visible}table{min-width:0;font-size:8pt}td,th{padding:.25rem}.controls,nav{display:none}header{background:white;color:black;padding:1rem}header a,.eyebrow,.metric strong,.lead{color:black}section{padding:1rem 0}}
+:root {
+  color-scheme: light;
+  --outer: #e5e3df;
+  --paper: #faf9f7;
+  --white: #fffefa;
+  --ink: #201e1c;
+  --muted: #5e5953;
+  --rule: #ded9d1;
+  --accent: #ffb47d;
+  --accent-ink: #773d24;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--outer); color: var(--ink); font: 1rem/1.58 system-ui, sans-serif; }
+a { color: var(--accent-ink); text-underline-offset: .19em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #a64825; outline-offset: 4px; }
+.sheet { max-width: 100rem; margin: clamp(.5rem, 2.5vw, 2.3rem) auto; width: calc(100% - clamp(1rem, 5vw, 4.6rem)); background: var(--paper); border: 1px solid #d7d3cd; }
+.wrap { max-width: 79rem; margin-inline: auto; }
+header { padding: 1.15rem clamp(1rem, 4vw, 3.5rem) 1.8rem; overflow: hidden; }
+.nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; position: relative; z-index: 1; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); font-size: .9rem; letter-spacing: -.025em; }
+.pixel { width: 4px; height: 4px; background: currentColor; box-shadow: 4px 0, 0 4px, 4px 4px, 8px -4px, 12px -4px, 8px 0, 12px 0; margin: 4px 12px 4px 0; flex: none; }
+.nav nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; background: #22211e; padding: .24rem; border-radius: .8rem; }
+.nav a { color: #fffaf3; text-decoration: none; padding: .42rem .68rem; border-radius: .6rem; font-size: .85rem; }
+.nav a:hover { background: #49413a; }
+.nav .primary { background: var(--accent); color: #241a13; font-weight: 680; }
+.nav .primary:hover { background: #ffca9f; }
+.hero { position: relative; isolation: isolate; display: grid; gap: 1.8rem; margin-top: clamp(2rem, 6vw, 4.7rem); padding-inline: clamp(0rem, 4vw, 2rem); }
+.hero::before { content: ""; position: absolute; z-index: -1; top: 5%; right: 3%; width: min(41rem, 57%); height: 98%; opacity: .87; pointer-events: none; background: radial-gradient(ellipse at 54% 63%, #eab5cb8a, transparent 49%), radial-gradient(ellipse at 43% 36%, #f9ac717d, transparent 45%), radial-gradient(ellipse at 67% 71%, #a9ceccad, transparent 51%); mask-image: radial-gradient(ellipse at center, black 42%, transparent 76%); }
+.lens { position: absolute; z-index: -1; top: 1%; right: 10%; width: min(35%, 24rem); aspect-ratio: 1.2; transform: rotate(-16deg); pointer-events: none; border-radius: 50%; border: 1px solid #ffffffba; background: radial-gradient(ellipse at 35% 20%, #fffaf6, transparent 32%), radial-gradient(ellipse at 40% 39%, #ffc484a8, transparent 47%), radial-gradient(ellipse at 66% 68%, #d4a1c5a6, transparent 44%), radial-gradient(ellipse at 80% 80%, #94cacbb3, transparent 60%); box-shadow: inset 9px 10px 24px #ffffffb3, inset -10px -7px 28px #a3bdce68, 0 24px 45px #a7959040; }
+.lens::after { content: ""; position: absolute; border-radius: 50%; inset: 13% 9%; border-top: 1px solid #fff9; border-bottom: 1px solid #fff9; }
+.intro { position: relative; max-width: 49rem; }
+.eyebrow { display: flex; align-items: center; gap: .65rem; margin-bottom: .85rem; font: .8rem/1.45 var(--mono); letter-spacing: .055em; text-transform: uppercase; }
+.eyebrow .pixel { color: #923e25; }
+h1 { font-size: clamp(2.7rem, 7vw, 6.5rem); font-weight: 760; line-height: .95; letter-spacing: -.075em; margin: 0 0 1.05rem; text-wrap: balance; }
+h2 { font-size: clamp(1.8rem, 3.8vw, 3.2rem); font-weight: 720; line-height: 1.08; letter-spacing: -.055em; margin: 0 0 .75rem; }
+h3 { font-size: 1.06rem; line-height: 1.36; margin: .3rem 0 .5rem; }
+.lead { font-size: clamp(1rem, 1.7vw, 1.15rem); color: #46403a; max-width: 39rem; margin: 0; }
+.metrics, .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .65rem; }
+.metric { display: grid; align-content: start; gap: .2rem; min-height: 6rem; padding: .72rem .9rem; color: var(--ink); background: #fffdf9c9; border: 1px solid #fff; border-radius: .65rem; box-shadow: 0 2px 12px #57392b0a; backdrop-filter: blur(12px); }
+.metric strong { display: block; font: 700 clamp(1.55rem, 3.5vw, 2.6rem)/1.1 var(--mono); letter-spacing: -.055em; }
+.metric span { font-size: .88rem; }
+.metric:first-child { background: #ffe1cbe0; }
+main { padding: 0 clamp(1rem, 4vw, 3.5rem) 1rem; }
+section { padding: 2.65rem 0; border-top: 1px solid var(--rule); }
+.cards { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1rem 0 1.35rem; }
+.card { background: var(--white); border: 1px solid var(--rule); padding: .95rem 1rem; border-radius: .65rem; }
+.card p { margin: .3rem 0; color: var(--muted); }
+.bar-row { display: grid; grid-template-columns: minmax(9rem, 17rem) 1fr 3rem; gap: .7rem; align-items: center; margin: .48rem 0; font-size: .91rem; }
+.bar-row strong { font-family: var(--mono); }
+.bar { background: #eae4db; border-radius: .2rem; height: .48rem; }
+.bar i { background: #a85332; height: 100%; display: block; border-radius: .2rem; }
+.controls { display: flex; gap: .65rem; flex-wrap: wrap; align-items: end; margin: 1.12rem 0 .6rem; }
+.controls label { display: grid; gap: .2rem; color: var(--muted); font-size: .9rem; }
+input, select, button { font: inherit; color: var(--ink); background: var(--white); border: 1px solid #c0b5a9; border-radius: .48rem; padding: .48rem .7rem; max-width: 100%; }
+button { background: #261f1b; border-color: #261f1b; color: #fff9f3; cursor: pointer; }
+button:hover { background: #50372a; }
+.tablebox { overflow: auto; max-height: 40rem; border: 1px solid var(--rule); border-radius: .55rem; background: var(--white); }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 57rem; font-size: .9rem; }
+td, th { vertical-align: top; text-align: left; padding: .8rem; border-bottom: 1px solid #e9e3db; }
+thead th { position: sticky; top: 0; background: #f2eae0; z-index: 1; }
+tbody th { min-width: 9rem; }
+tbody td:nth-child(5) { min-width: 11rem; }
+tbody td:nth-child(6) { min-width: 12rem; }
+small { display: block; color: var(--muted); font-size: .84rem; font-weight: 400; margin-top: .3rem; }
+details ul { padding-left: 1.1rem; overflow-wrap: anywhere; }
+summary { cursor: pointer; color: var(--accent-ink); }
+.badge { display: inline-block; border-radius: .28rem; padding: .12rem .42rem; background: #eee8e1; }
+.pilot { background: #deeee4; }
+.outreach { background: #f2e2eb; }
+.conditional { background: #ffead4; }
+.muted { color: var(--muted); }
+.number { font-size: 1.25rem; font-weight: 720; }
+pre { background: #27221e; color: #fff2e5; padding: 1rem; border-radius: .55rem; overflow: auto; }
+footer { padding: 1rem 0; color: var(--muted); border-top: 1px solid var(--rule); font-size: .88rem; }
+@media (max-width: 740px) {
+  .cards { grid-template-columns: 1fr; }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lens { width: 49%; right: 0; top: 7%; opacity: .65; }
+  .bar-row { grid-template-columns: minmax(8rem, 1.3fr) 1fr 2.4rem; }
+  .controls label { min-width: 0; }
+  .controls input, .controls select { width: 100%; }
+}
+@media (max-width: 400px) {
+  .nav a { padding: .35rem .46rem; }
+  .hero { gap: 1.25rem; }
+  .metric { padding-inline: .65rem; }
+}
+@media print {
+  .sheet { width: 100%; margin: 0; border: 0; }
+  .tablebox { max-height: none; overflow: visible; }
+  table { min-width: 0; font-size: 8pt; }
+  td, th { padding: .25rem; }
+  .controls, nav, .lens, .hero::before, #download-discovery { display: none; }
+  header, section { padding: 1rem; }
+}
 </style>
 </head>
 <body>
+<div class="sheet">
 <header><div class="wrap">
-<div class="nav"><strong>Composio take-home · AI Product Ops</strong><nav aria-label="Case study sections"><a href="#findings">Findings</a><a href="#matrix">App matrix</a><a href="#workflow">Pipeline</a><a href="#verification">Verification</a></nav></div>
-<div class="intro"><div class="eyebrow">Integration research · December 2026</div><h1>Which apps are ready for an agent toolkit?</h1>
-<p class="lead">A documentation-based assessment of {{TOTAL}} apps. Start with apps that offer a test environment or scoped credentials, and treat production approval as a separate milestone.</p></div>
-<div class="metrics"><div class="metric"><strong>{{PILOT}}</strong>Pilot candidates</div><div class="metric"><strong>{{CONDITIONAL}}</strong>Conditional builds</div><div class="metric"><strong>{{OUTREACH}}</strong>Vendor outreach</div><div class="metric"><strong>{{RESEARCH}}</strong>Research needed</div></div>
+<div class="nav">
+  <strong class="brand"><span class="pixel" aria-hidden="true"></span>Composio · AI Product Ops</strong>
+  <nav aria-label="Case study sections"><a href="#findings">Findings</a><a class="primary" href="#matrix">App matrix</a><a href="#workflow">Pipeline</a><a href="#verification">Verification</a></nav>
+</div>
+<div class="hero">
+  <div class="lens" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="eyebrow">Integration research · December 2026</div>
+    <h1>Which apps are ready for an agent toolkit?</h1>
+    <p class="lead">A documentation-based assessment of {{TOTAL}} apps. Start with apps that offer a test environment or scoped credentials, and treat production approval as a separate milestone.</p>
+  </div>
+  <div class="metrics">
+    <div class="metric"><strong>{{PILOT}}</strong><span>Pilot candidates</span></div>
+    <div class="metric"><strong>{{CONDITIONAL}}</strong><span>Conditional builds</span></div>
+    <div class="metric"><strong>{{OUTREACH}}</strong><span>Vendor outreach</span></div>
+    <div class="metric"><strong>{{RESEARCH}}</strong><span>Research needed</span></div>
+  </div>
+</div>
 </div></header>
 <main class="wrap">
 <section id="findings"><h2>What the 100 apps show</h2>
@@ -57,6 +166,7 @@ python3 render.py</code></pre>
 <p>Page access can fail or return sparse text. A token mention can describe a different product or flow. Keep the gap visible and verify the exact credential, environment and action before committing to build.</p>
 </section>
 <footer>100 app toolkit assessment · Prepared for the Composio AI Product Ops take-home</footer></main>
+</div>
 <script id="research-data" type="application/json">{{DATA}}</script>
 <script id="discovery-data" type="application/json">{{DISCOVERY_DATA}}</script>
 <script>
