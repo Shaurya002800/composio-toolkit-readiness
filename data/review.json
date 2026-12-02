@@ -1,0 +1,117 @@
+{
+  "1": {
+    "access": "Free",
+    "blocker": "Developer Edition is free. Confirm production org edition and app policy separately."
+  },
+  "21": {
+    "mcp": "Not established in this source set"
+  },
+  "31": {
+    "auth": "OAuth2",
+    "blocker": "Google retired developer tokens on September 9, 2026. API access level now belongs to the Google Cloud project."
+  },
+  "41": {
+    "mcp": "Shop MCP for storefronts",
+    "blocker": "Use a development store for Admin API work. Shop MCP covers storefront workflows. The general Shopify MCP is listed as unavailable."
+  },
+  "42": {
+    "blocker": "Use a local WordPress installation with WooCommerce and generate REST keys. HTTPS supports Basic transport."
+  },
+  "55": {
+    "mcp": "Official Apify MCP"
+  },
+  "56": {
+    "mcp": "Official Firecrawl MCP"
+  },
+  "58": {
+    "blocker": "Local CLI wrapper. Expose only public lookups under the deployment’s acceptable-use rules."
+  },
+  "60": {
+    "mcp": "Official Clay MCP",
+    "verdict": "Conditional",
+    "access": "Admin",
+    "surface": "Vendor MCP for enrichment. Broader inbound HTTP API coverage remains unverified.",
+    "blocker": "Confirm workspace setup and the specific MCP actions and credits."
+  },
+  "61": {
+    "mcp": "Official GitHub MCP"
+  },
+  "64": {
+    "mcp": "Official Cloudflare MCP servers"
+  },
+  "65": {
+    "mcp": "Official Supabase MCP"
+  },
+  "66": {
+    "mcp": "Official Neo4j MCP"
+  },
+  "70": {
+    "mcp": "Official Sentry MCP"
+  },
+  "71": {
+    "mcp": "Official Notion MCP"
+  },
+  "73": {
+    "mcp": "Official Linear MCP"
+  },
+  "74": {
+    "mcp": "Official Atlassian Rovo MCP"
+  },
+  "76": {
+    "mcp": "Official monday platform MCP"
+  },
+  "77": {
+    "mcp": "Official ClickUp MCP"
+  },
+  "81": {
+    "mcp": "Official Stripe MCP"
+  },
+  "82": {
+    "blocker": "Sandbox supports test Items. Production access must be requested separately in the dashboard."
+  },
+  "91": {
+    "description": "Enterprise research assistant for source-based notebooks",
+    "surface": "Enterprise REST: notebooks and sources. Renamed Gemini Notebook Enterprise.",
+    "blocker": "Requires the relevant Cloud project IAM roles and licensing or trial entitlement."
+  },
+  "92": {
+    "mcp": "Official Otter MCP",
+    "surface": "Official MCP and Enterprise HTTP API for conversations and transcripts.",
+    "blocker": "The public API is available to Enterprise workspaces and uses bearer API keys. Verify MCP entitlement independently.",
+    "auth": "API key",
+    "access": "Paid"
+  },
+  "96": {
+    "mcp": "Official Devin MCP",
+    "auth": "API key",
+    "blocker": "Vendor MCP uses a Devin API key. Verify API generation and entitlement for the chosen account."
+  },
+  "97": {
+    "mcp": "Official Higgsfield MCP",
+    "verdict": "Conditional",
+    "surface": "Official CLI for AI media generation",
+    "blocker": "The enterprise guide describes using workspace credits without a separate API key. Confirm workspace eligibility.",
+    "auth": "Account session"
+  },
+  "98": {
+    "blocker": "Wrap local rendering. Limit execution time and accessible files."
+  },
+  "100": {
+    "mcp": "Official Grain MCP",
+    "verdict": "Conditional",
+    "surface": "Official MCP for meeting recordings and insights. Check separate HTTP API coverage.",
+    "blocker": "Confirm workspace permissions, plan and the exact actions available."
+  },
+  "85": {
+    "description": "Foreign exchange verification and spread audit",
+    "surface": "Vendor describes FX verification. Developer endpoint and authentication remain unconfirmed in retrieved text.",
+    "blocker": "Request endpoint and credential details for the FX Audit API and MCP before classifying readiness."
+  },
+  "94": {
+    "auth": "API key",
+    "verdict": "Conditional",
+    "mcp": "Official Consensus MCP",
+    "surface": "REST search API and MCP for research papers",
+    "blocker": "The account dashboard issues API keys. API and MCP calls share a subscription-based pool. Verify free-tier quota."
+  }
+}

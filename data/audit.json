@@ -1,0 +1,14 @@
+[
+  {"id":1,"field":"access","expected":"Free","note":"Developer Edition sign-up documents a free developer environment.","source":"https://developer.salesforce.com/signup"},
+  {"id":31,"field":"auth","expected":"OAuth2","note":"Google Cloud project access replaces the separate developer token.","source":"https://developers.google.com/google-ads/api/docs/first-call/dev-token"},
+  {"id":42,"field":"access","expected":"Local","note":"A WooCommerce store controls generation of REST credentials. Verify on a local installation.","source":"https://developer.woocommerce.com/docs/apis/rest-api/authentication"},
+  {"id":55,"field":"mcp","expected":"Official Apify MCP","note":"The vendor documents remote OAuth and local API-token options.","source":"https://docs.apify.com/mcp"},
+  {"id":61,"field":"mcp","expected":"Official GitHub MCP","note":"GitHub maintains the official server.","source":"https://github.com/github/github-mcp-server"},
+  {"id":66,"field":"mcp","expected":"Official Neo4j MCP","note":"Neo4j documents its own server and install paths.","source":"https://neo4j.com/docs/mcp/current/"},
+  {"id":73,"field":"mcp","expected":"Official Linear MCP","note":"Linear documents its hosted server and authentication options.","source":"https://linear.app/docs/mcp"},
+  {"id":81,"field":"mcp","expected":"Official Stripe MCP","note":"Stripe documents its server and restricted credential setup.","source":"https://docs.stripe.com/mcp"},
+  {"id":82,"field":"access","expected":"Trial","note":"The first pass correctly found a sandbox. The second pass added explicit production separation.","source":"https://plaid.com/docs/api/"},
+  {"id":92,"field":"mcp","expected":"Official Otter MCP","note":"Otter publishes an MCP setup and capabilities guide.","source":"https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server.md"},
+  {"id":97,"field":"verdict","expected":"Conditional","note":"Higgsfield confirmed its official CLI. Credential and credit validation still precede the pilot.","source":"https://higgsfield.ai/CLI"},
+  {"id":100,"field":"mcp","expected":"Official Grain MCP","note":"Grain provides first-party MCP setup documentation.","source":"https://developers.grain.com/mcp/"}
+]

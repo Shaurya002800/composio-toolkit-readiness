@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "pass": 1,
+    "requested": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
+    "resolved": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-what-is-rest-api.html",
+    "status": "retrieved",
+    "signals": [
+      "REST"
+    ]
+  },
+  {
+    "id": 1,
+    "pass": 2,
+    "requested": "https://developer.salesforce.com/signup",
+    "resolved": "https://docs.slack.dev/quickstart/",
+    "status": "retrieved",
+    "signals": [
+      "Sandbox",
+      "CLI"
+    ]
+  },
+  {
+    "id": 2,
+    "pass": 1,
+    "requested": "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+    "resolved": "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "Plan"
+    ]
+  },
+  {
+    "id": 3,
+    "pass": 1,
+    "requested": "https://developers.pipedrive.com/docs/api/v1",
+    "resolved": "https://developers.pipedrive.com/docs/api/v1",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 4,
+    "pass": 1,
+    "requested": "https://docs.attio.com/rest-api/overview",
+    "resolved": "https://docs.attio.com/rest-api/overview",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "REST"
+    ]
+  },
+  {
+    "id": 5,
+    "pass": 1,
+    "requested": "https://docs.twenty.com/developers/extend/capabilities/apis",
+    "resolved": "https://docs.twenty.com/developers/extend/api",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "GraphQL",
+      "REST"
+    ]
+  },
+  {
+    "id": 6,
+    "pass": 1,
+    "requested": "https://developers.podio.com/authentication",
+    "resolved": "https://developers.podio.com/authentication",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token"
+    ]
+  },
+  {
+    "id": 7,
+    "pass": 1,
+    "requested": "https://zoho.com/crm/developer/docs/api/v8/",
+    "resolved": "https://developer.close.com/api/overview/api-key-authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Basic"
+    ]
+  },
+  {
+    "id": 8,
+    "pass": 2,
+    "requested": "https://developer.close.com/topics/authentication/",
+    "resolved": "https://developer.close.com/api/overview/api-key-authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Basic",
+      "Plan"
+    ]
+  },
+  {
+    "id": 9,
+    "pass": 1,
+    "requested": "https://developer.copper.com/",
+    "resolved": "https://developer.copper.com/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2"
+    ]
+  },
+  {
+    "id": 10,
+    "pass": 1,
+    "requested": "https://api.docs.dealcloud.com/",
+    "resolved": "https://api.docs.dealcloud.com/",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 11,
+    "pass": 1,
+    "requested": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "resolved": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "Basic"
+    ]
+  },
+  {
+    "id": 12,
+    "pass": 1,
+    "requested": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "resolved": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST",
+      "MCP"
+    ]
+  },
+  {
+    "id": 13,
+    "pass": 1,
+    "requested": "https://developers.freshdesk.com/api/",
+    "resolved": "https://developers.freshdesk.com/api/",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 14,
+    "pass": 1,
+    "requested": "https://dev.frontapp.com/docs/authentication",
+    "resolved": "https://dev.frontapp.com/docs/authentication",
+    "status": "retrieved",
+    "signals": [
+      "Token"
+    ]
+  },
+  {
+    "id": 15,
+    "pass": 1,
+    "requested": "https://docs.usepylon.com/",
+    "resolved": "https://docs.usepylon.com/pylon-docs",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  },
+  {
+    "id": 16,
+    "pass": 1,
+    "requested": "https://support.liveagent.com/343016-API",
+    "resolved": "https://support.liveagent.com/343016-API",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 16,
+    "pass": 2,
+    "requested": "https://support.liveagent.com/741982-API-key",
+    "resolved": "https://support.liveagent.com/741982-API-key",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "REST"
+    ]
+  },
+  {
+    "id": 17,
+    "pass": 1,
+    "requested": "https://plain.com/docs/api-reference/graphql/overview",
+    "resolved": "https://plain.com/docs/api-reference/graphql/overview",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token"
+    ]
+  },
+  {
+    "id": 18,
+    "pass": 2,
+    "requested": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "resolved": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token"
+    ]
+  },
+  {
+    "id": 19,
+    "pass": 1,
+    "requested": "https://developers.gorgias.com/reference/authentication",
+    "resolved": "https://developers.gorgias.com/reference/authentication",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key"
+    ]
+  },
+  {
+    "id": 20,
+    "pass": 1,
+    "requested": "https://developer.gladly.com/rest/",
+    "resolved": "https://developer.gladly.com/rest/",
+    "status": "retrieved",
+    "signals": [
+      "Basic",
+      "REST",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 21,
+    "pass": 1,
+    "requested": "https://api.slack.com/authentication",
+    "resolved": "https://docs.slack.dev/authentication/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token",
+      "CLI"
+    ]
+  },
+  {
+    "id": 22,
+    "pass": 1,
+    "requested": "https://twilio.com/docs/iam/api-keys",
+    "resolved": "https://twilio.com/docs/iam/api-keys",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 22,
+    "pass": 2,
+    "requested": "https://www.twilio.com/docs/iam/api-keys",
+    "resolved": "https://www.twilio.com/docs/iam/api-keys",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token",
+      "REST",
+      "CLI"
+    ]
+  },
+  {
+    "id": 23,
+    "pass": 2,
+    "requested": "https://www.zoho.com/cliq/help/restapi/v2/oauth/",
+    "resolved": "https://www.zoho.com/cliq/help/restapi/v2/oauth/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token"
+    ]
+  },
+  {
+    "id": 23,
+    "pass": 2,
+    "requested": "https://zoho.com/cliq/help/restapi/v2/",
+    "resolved": "https://zoho.com/cliq/help/restapi/v2/",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 24,
+    "pass": 2,
+    "requested": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token",
+    "resolved": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token",
+    "status": "retrieved",
+    "signals": [
+      "REST",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 25,
+    "pass": 1,
+    "requested": "https://pumble.com/help/",
+    "resolved": "https://pumble.com/help/",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  },
+  {
+    "id": 26,
+    "pass": 1,
+    "requested": "https://discord.com/developers/docs/reference",
+    "resolved": "https://docs.discord.com/developers/reference",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "REST",
+      "Plan"
+    ]
+  },
+  {
+    "id": 27,
+    "pass": 1,
+    "requested": "https://core.telegram.org/bots/api",
+    "resolved": "https://core.telegram.org/bots/api",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 28,
+    "pass": 1,
+    "requested": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+    "resolved": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+    "status": "retrieved",
+    "signals": [
+      "Token"
+    ]
+  },
+  {
+    "id": 29,
+    "pass": 1,
+    "requested": "https://developer.aircall.io/api-references/",
+    "resolved": "https://developers.aircall.io/api-references",
+    "status": "retrieved",
+    "signals": [
+      "Basic",
+      "REST"
+    ]
+  },
+  {
+    "id": 30,
+    "pass": 1,
+    "requested": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+    "resolved": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Basic",
+      "JWT"
+    ]
+  },
+  {
+    "id": 31,
+    "pass": 1,
+    "requested": "https://developers.google.com/google-ads/api/docs/access-levels",
+    "resolved": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+    "status": "retrieved",
+    "signals": [
+      "Approval",
+      "MCP"
+    ]
+  },
+  {
+    "id": 31,
+    "pass": 2,
+    "requested": "https://developers.google.com/google-ads/api/docs/first-call/dev-token",
+    "resolved": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+    "status": "retrieved",
+    "signals": [
+      "Approval",
+      "MCP"
+    ]
+  },
+  {
+    "id": 32,
+    "pass": 1,
+    "requested": "https://developers.facebook.com/docs/marketing-apis/",
+    "resolved": "https://developers.facebook.com/docs/marketing-apis/",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 32,
+    "pass": 2,
+    "requested": "https://developers.facebook.com/docs/marketing-api/offline-conversions/getting-started",
+    "resolved": "https://developers.facebook.com/docs/marketing-api/offline-conversions/getting-started",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Plan",
+      "CLI"
+    ]
+  },
+  {
+    "id": 33,
+    "pass": 1,
+    "requested": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access",
+    "resolved": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11",
+    "status": "retrieved",
+    "signals": [
+      "Approval"
+    ]
+  },
+  {
+    "id": 34,
+    "pass": 1,
+    "requested": "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc",
+    "resolved": "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "MCP"
+    ]
+  },
+  {
+    "id": 35,
+    "pass": 1,
+    "requested": "https://mailchimp.com/developer/marketing/guides/quick-start/",
+    "resolved": "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 36,
+    "pass": 1,
+    "requested": "https://developers.klaviyo.com/en/docs/authenticate_",
+    "resolved": "https://developers.klaviyo.com/en/docs/authenticate_",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 37,
+    "pass": 1,
+    "requested": "https://developer.systeme.io/",
+    "resolved": "https://developer.systeme.io/reference/api",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 38,
+    "pass": 1,
+    "requested": "https://developers.pinterest.com/docs/getting-started/getting-access/",
+    "resolved": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token"
+    ]
+  },
+  {
+    "id": 39,
+    "pass": 1,
+    "requested": "https://developers.facebook.com/docs/threads/",
+    "resolved": "https://developers.facebook.com/documentation/threads",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 40,
+    "pass": 1,
+    "requested": "https://twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+    "resolved": "https://twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 41,
+    "pass": 1,
+    "requested": "https://shopify.dev/docs/api/admin-graphql",
+    "resolved": "https://shopify.dev/docs/api/admin-graphql/latest",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "CLI"
+    ]
+  },
+  {
+    "id": 41,
+    "pass": 2,
+    "requested": "https://shopify.dev/docs/agents/shop-mcp",
+    "resolved": "https://shopify.dev/docs/agents/shop-mcp",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 41,
+    "pass": 2,
+    "requested": "https://shopify.dev/docs/api/shopify-mcp",
+    "resolved": "https://shopify.dev/docs/api/shopify-mcp",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "REST",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 42,
+    "pass": 1,
+    "requested": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "resolved": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "REST"
+    ]
+  },
+  {
+    "id": 42,
+    "pass": 2,
+    "requested": "https://developer.woocommerce.com/docs/apis/rest-api/authentication",
+    "resolved": "https://developer.woocommerce.com/docs/apis/rest-api/authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "REST"
+    ]
+  },
+  {
+    "id": 43,
+    "pass": 1,
+    "requested": "https://developer.bigcommerce.com/docs/start/authentication",
+    "resolved": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST"
+    ]
+  },
+  {
+    "id": 44,
+    "pass": 1,
+    "requested": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "resolved": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token",
+      "JWT"
+    ]
+  },
+  {
+    "id": 45,
+    "pass": 1,
+    "requested": "https://developer.adobe.com/commerce/webapi/get-started/",
+    "resolved": "https://developer.adobe.com/commerce/webapi/get-started/",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "REST"
+    ]
+  },
+  {
+    "id": 46,
+    "pass": 1,
+    "requested": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "resolved": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token",
+      "Plan"
+    ]
+  },
+  {
+    "id": 47,
+    "pass": 1,
+    "requested": "https://docs.ecwid.com/api-reference/",
+    "resolved": "https://docs.ecwid.com/api-reference",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "REST"
+    ]
+  },
+  {
+    "id": 48,
+    "pass": 1,
+    "requested": "https://gumroad.com/api",
+    "resolved": "https://gumroad.com/api",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 49,
+    "pass": 1,
+    "requested": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+    "resolved": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 50,
+    "pass": 1,
+    "requested": "https://fanbasis.com/",
+    "resolved": "https://fanbasis.com/",
+    "status": "no capture returned",
+    "signals": []
+  },
+  {
+    "id": 51,
+    "pass": 1,
+    "requested": "https://docs.dataforseo.com/v3/",
+    "resolved": "https://docs.dataforseo.com/v3/",
+    "status": "no capture returned",
+    "signals": []
+  },
+  {
+    "id": 51,
+    "pass": 2,
+    "requested": "https://docs.dataforseo.com/v3/auth/",
+    "resolved": "https://docs.dataforseo.com/v3/auth/",
+    "status": "retrieved",
+    "signals": [
+      "Basic",
+      "REST",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 52,
+    "pass": 1,
+    "requested": "https://seranking.com/api.html",
+    "resolved": "https://seranking.com/api.html",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 53,
+    "pass": 1,
+    "requested": "https://docs.ahrefs.com/docs/api/reference/introduction",
+    "resolved": "https://docs.ahrefs.com/en/api/docs/introduction",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "REST",
+      "Plan"
+    ]
+  },
+  {
+    "id": 54,
+    "pass": 1,
+    "requested": "https://docs.mrscraper.com/",
+    "resolved": "https://docs.mrscraper.com/docs/getting-started/overview",
+    "status": "retrieved",
+    "signals": [
+      "Plan",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 55,
+    "pass": 1,
+    "requested": "https://docs.apify.com/api/v2",
+    "resolved": "https://docs.apify.com/api/v2",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 55,
+    "pass": 2,
+    "requested": "https://docs.apify.com/mcp",
+    "resolved": "https://docs.apify.com/mcp",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "MCP"
+    ]
+  },
+  {
+    "id": 56,
+    "pass": 1,
+    "requested": "https://docs.firecrawl.dev/api-reference/introduction",
+    "resolved": "https://docs.firecrawl.dev/api-reference/introduction",
+    "status": "retrieved",
+    "signals": [
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 56,
+    "pass": 2,
+    "requested": "https://docs.firecrawl.dev/mcp-server",
+    "resolved": "https://docs.firecrawl.dev/mcp-server",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Sandbox",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 57,
+    "pass": 1,
+    "requested": "https://docs.brightdata.com/api-reference/introduction",
+    "resolved": "https://docs.brightdata.com/api-reference/authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Approval",
+      "CLI"
+    ]
+  },
+  {
+    "id": 58,
+    "pass": 1,
+    "requested": "https://github.com/sherlock-project/sherlock",
+    "resolved": "https://github.com/sherlock-project/sherlock",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 58,
+    "pass": 2,
+    "requested": "https://github.com/sherlock-project/sherlock?tab=readme-ov-file",
+    "resolved": "https://github.com/sherlock-project/sherlock?tab=readme-ov-file",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 59,
+    "pass": 1,
+    "requested": "https://waterfall.io/",
+    "resolved": "https://waterfall.io/",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "JWT",
+      "REST"
+    ]
+  },
+  {
+    "id": 60,
+    "pass": 2,
+    "requested": "https://university.clay.com/docs/http-api-integration",
+    "resolved": "https://university.clay.com/docs/http-api-integration",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "Basic",
+      "JWT",
+      "REST",
+      "CLI"
+    ]
+  },
+  {
+    "id": 60,
+    "pass": 2,
+    "requested": "https://university.clay.com/docs/mcp-settings",
+    "resolved": "https://university.clay.com/docs/mcp-settings",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Plan",
+      "MCP"
+    ]
+  },
+  {
+    "id": 61,
+    "pass": 1,
+    "requested": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "resolved": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "status": "no capture returned",
+    "signals": []
+  },
+  {
+    "id": 61,
+    "pass": 2,
+    "requested": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api?apiVersion=2022-11-28",
+    "resolved": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api?apiVersion=2022-11-28",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "Basic",
+      "JWT",
+      "REST",
+      "CLI"
+    ]
+  },
+  {
+    "id": 61,
+    "pass": 2,
+    "requested": "https://github.com/github/github-mcp-server",
+    "resolved": "https://github.com/github/github-mcp-server",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  },
+  {
+    "id": 62,
+    "pass": 1,
+    "requested": "https://vercel.com/docs/rest-api",
+    "resolved": "https://vercel.com/docs/rest-api",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST",
+      "Sandbox",
+      "CLI"
+    ]
+  },
+  {
+    "id": 63,
+    "pass": 1,
+    "requested": "https://docs.netlify.com/api/get-started/",
+    "resolved": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "status": "retrieved",
+    "signals": [
+      "CLI"
+    ]
+  },
+  {
+    "id": 64,
+    "pass": 1,
+    "requested": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+    "resolved": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 64,
+    "pass": 2,
+    "requested": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "resolved": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "Sandbox",
+      "MCP"
+    ]
+  },
+  {
+    "id": 65,
+    "pass": 1,
+    "requested": "https://supabase.com/docs/reference/api/introduction",
+    "resolved": "https://supabase.com/docs/reference/api/introduction",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "REST",
+      "CLI"
+    ]
+  },
+  {
+    "id": 65,
+    "pass": 2,
+    "requested": "https://supabase.com/docs/guides/ai-tools/mcp",
+    "resolved": "https://supabase.com/docs/guides/ai-tools/mcp",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "REST",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 66,
+    "pass": 1,
+    "requested": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+    "resolved": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "CLI"
+    ]
+  },
+  {
+    "id": 66,
+    "pass": 2,
+    "requested": "https://neo4j.com/docs/mcp/current/",
+    "resolved": "https://neo4j.com/docs/mcp/current/",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 67,
+    "pass": 1,
+    "requested": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+    "resolved": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+    "status": "retrieved",
+    "signals": [
+      "REST"
+    ]
+  },
+  {
+    "id": 68,
+    "pass": 1,
+    "requested": "https://mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+    "resolved": "https://docs.datadoghq.com/api/latest/authentication.md",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 69,
+    "pass": 2,
+    "requested": "https://docs.datadoghq.com/api/latest/authentication/",
+    "resolved": "https://docs.datadoghq.com/api/latest/authentication.md",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 70,
+    "pass": 1,
+    "requested": "https://docs.sentry.io/api/auth/",
+    "resolved": "https://docs.sentry.io/api/auth/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key"
+    ]
+  },
+  {
+    "id": 70,
+    "pass": 2,
+    "requested": "https://docs.sentry.io/product/sentry-mcp/",
+    "resolved": "https://mcp.sentry.dev/",
+    "status": "retrieved",
+    "signals": [
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 71,
+    "pass": 1,
+    "requested": "https://developers.notion.com/docs/authorization",
+    "resolved": "https://developers.notion.com/guides/authorization/overview",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token",
+      "CLI"
+    ]
+  },
+  {
+    "id": 71,
+    "pass": 2,
+    "requested": "https://developers.notion.com/docs/mcp",
+    "resolved": "https://developers.notion.com/guides/mcp/overview",
+    "status": "retrieved",
+    "signals": [
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 72,
+    "pass": 1,
+    "requested": "https://airtable.com/developers/web/api/authentication",
+    "resolved": "https://airtable.com/developers/web/api/authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token"
+    ]
+  },
+  {
+    "id": 73,
+    "pass": 1,
+    "requested": "https://linear.app/developers/graphql",
+    "resolved": "https://linear.app/developers/graphql",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token",
+      "GraphQL"
+    ]
+  },
+  {
+    "id": 73,
+    "pass": 2,
+    "requested": "https://linear.app/docs/mcp",
+    "resolved": "https://linear.app/docs/mcp",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token",
+      "MCP"
+    ]
+  },
+  {
+    "id": 74,
+    "pass": 1,
+    "requested": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "resolved": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "status": "retrieved",
+    "signals": [
+      "REST"
+    ]
+  },
+  {
+    "id": 74,
+    "pass": 2,
+    "requested": "https://developer.atlassian.com/cloud/rovo-mcp/guides/getting-started/",
+    "resolved": "https://developer.atlassian.com/cloud/rovo-mcp/guides/getting-started/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Sandbox",
+      "MCP"
+    ]
+  },
+  {
+    "id": 75,
+    "pass": 1,
+    "requested": "https://developers.asana.com/docs/authentication",
+    "resolved": "https://developers.asana.com/docs/authentication",
+    "status": "retrieved",
+    "signals": [
+      "Token"
+    ]
+  },
+  {
+    "id": 76,
+    "pass": 1,
+    "requested": "https://developer.monday.com/api-reference/docs/authentication",
+    "resolved": "https://developer.monday.com/api-reference/docs/authentication",
+    "status": "retrieved",
+    "signals": [
+      "Token"
+    ]
+  },
+  {
+    "id": 76,
+    "pass": 2,
+    "requested": "https://developer.monday.com/api-reference/docs/platform-mcp-tools",
+    "resolved": "https://developer.monday.com/api-reference/docs/platform-mcp-tools",
+    "status": "retrieved",
+    "signals": [
+      "GraphQL",
+      "MCP"
+    ]
+  },
+  {
+    "id": 77,
+    "pass": 1,
+    "requested": "https://developer.clickup.com/docs/authentication",
+    "resolved": "https://developer.clickup.com/docs/authentication",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token"
+    ]
+  },
+  {
+    "id": 77,
+    "pass": 2,
+    "requested": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+    "resolved": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token",
+      "MCP"
+    ]
+  },
+  {
+    "id": 78,
+    "pass": 1,
+    "requested": "https://coda.io/developers/apis/v1",
+    "resolved": "https://docs.superhuman.com/developers/apis/v1",
+    "status": "retrieved",
+    "signals": [
+      "REST",
+      "MCP"
+    ]
+  },
+  {
+    "id": 79,
+    "pass": 1,
+    "requested": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+    "resolved": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token"
+    ]
+  },
+  {
+    "id": 80,
+    "pass": 1,
+    "requested": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "resolved": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token",
+      "Basic"
+    ]
+  },
+  {
+    "id": 81,
+    "pass": 1,
+    "requested": "https://docs.stripe.com/api/authentication",
+    "resolved": "https://docs.stripe.com/api/authentication",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token",
+      "Basic",
+      "CLI"
+    ]
+  },
+  {
+    "id": 81,
+    "pass": 2,
+    "requested": "https://docs.stripe.com/mcp",
+    "resolved": "https://docs.stripe.com/mcp",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 82,
+    "pass": 1,
+    "requested": "https://plaid.com/docs/sandbox/",
+    "resolved": "https://plaid.com/docs/sandbox/",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Sandbox",
+      "MCP"
+    ]
+  },
+  {
+    "id": 82,
+    "pass": 2,
+    "requested": "https://plaid.com/docs/api/",
+    "resolved": "https://plaid.com/docs/api/",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Sandbox",
+      "MCP"
+    ]
+  },
+  {
+    "id": 83,
+    "pass": 1,
+    "requested": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
+    "resolved": "https://developers.binance.com/en/docs/products/spot/rest-api",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "REST",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 84,
+    "pass": 1,
+    "requested": "https://docs.nmi.com/",
+    "resolved": "https://docs.nmi.com/",
+    "status": "retrieved",
+    "signals": [
+      "Sandbox"
+    ]
+  },
+  {
+    "id": 85,
+    "pass": 1,
+    "requested": "https://ipayx.ai/docs",
+    "resolved": "https://ipayx.ai/docs",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 85,
+    "pass": 2,
+    "requested": "https://www.ipayx.ai/developers",
+    "resolved": "https://www.ipayx.ai/developers",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 86,
+    "pass": 2,
+    "requested": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+    "resolved": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 86,
+    "pass": 2,
+    "requested": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+    "resolved": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 86,
+    "pass": 2,
+    "requested": "https://developer.intuit.com/app/developer/qbo/docs/develop/sandboxes",
+    "resolved": "https://developer.intuit.com/app/developer/qbo/docs/develop/sandboxes",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 87,
+    "pass": 1,
+    "requested": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "resolved": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 87,
+    "pass": 2,
+    "requested": "https://developer.xero.com/documentation/guides/oauth2/overview",
+    "resolved": "https://developer.xero.com/documentation/guides/oauth2/overview",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 88,
+    "pass": 1,
+    "requested": "https://developer.brex.com/",
+    "resolved": "https://developer.brex.com/",
+    "status": "retrieved",
+    "signals": [
+      "REST"
+    ]
+  },
+  {
+    "id": 89,
+    "pass": 1,
+    "requested": "https://docs.ramp.com/developer-api/v1/guides/authentication",
+    "resolved": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST",
+      "Plan",
+      "CLI"
+    ]
+  },
+  {
+    "id": 90,
+    "pass": 2,
+    "requested": "https://pitchbook.com/products/data-feed",
+    "resolved": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST",
+      "Plan",
+      "CLI"
+    ]
+  },
+  {
+    "id": 91,
+    "pass": 1,
+    "requested": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "resolved": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "status": "no capture returned",
+    "signals": []
+  },
+  {
+    "id": 91,
+    "pass": 2,
+    "requested": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing",
+    "resolved": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing",
+    "status": "retrieved",
+    "signals": [
+      "Plan"
+    ]
+  },
+  {
+    "id": 91,
+    "pass": 2,
+    "requested": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "resolved": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "status": "retrieved",
+    "signals": [
+      "Token",
+      "REST",
+      "Plan",
+      "CLI"
+    ]
+  },
+  {
+    "id": 92,
+    "pass": 1,
+    "requested": "https://help.otter.ai/",
+    "resolved": "https://help.otter.ai/hc/en-us",
+    "status": "retrieved",
+    "signals": [
+      "Plan"
+    ]
+  },
+  {
+    "id": 92,
+    "pass": 2,
+    "requested": "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server.md",
+    "resolved": "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server.md",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  },
+  {
+    "id": 92,
+    "pass": 2,
+    "requested": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+    "resolved": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token",
+      "Plan"
+    ]
+  },
+  {
+    "id": 92,
+    "pass": 2,
+    "requested": "https://help.otter.ai/hc/en-us/articles/41386847732503-Otter-Public-API",
+    "resolved": "https://help.otter.ai/hc/en-us/articles/41386847732503-Otter-Public-API",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 93,
+    "pass": 1,
+    "requested": "https://developers.fathom.ai/",
+    "resolved": "https://developers.fathom.ai/",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
+  },
+  {
+    "id": 94,
+    "pass": 1,
+    "requested": "https://consensus.app/",
+    "resolved": "https://consensus.app/",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 94,
+    "pass": 2,
+    "requested": "https://help.consensus.app/en/articles/16516328-the-consensus-api",
+    "resolved": "https://help.consensus.app/en/articles/16516328-the-consensus-api",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Plan"
+    ]
+  },
+  {
+    "id": 95,
+    "pass": 1,
+    "requested": "https://docs.reducto.ai/",
+    "resolved": "https://docs.reducto.ai/",
+    "status": "retrieved",
+    "signals": [
+      "REST",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 96,
+    "pass": 1,
+    "requested": "https://docs.devin.ai/api-reference/overview",
+    "resolved": "https://docs.devin.ai/api-reference/overview",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Token",
+      "REST"
+    ]
+  },
+  {
+    "id": 96,
+    "pass": 2,
+    "requested": "https://docs.devin.ai/work-with-devin/devin-mcp",
+    "resolved": "https://docs.devin.ai/work-with-devin/devin-mcp",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 97,
+    "pass": 1,
+    "requested": "https://higgsfield.ai/cli",
+    "resolved": "https://higgsfield.ai/cli",
+    "status": "retrieved",
+    "signals": [
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 97,
+    "pass": 2,
+    "requested": "https://higgsfield.ai/CLI",
+    "resolved": "https://higgsfield.ai/cli",
+    "status": "retrieved",
+    "signals": [
+      "CLI"
+    ]
+  },
+  {
+    "id": 97,
+    "pass": 2,
+    "requested": "https://higgsfield.ai/enterprise-help-center/platform/integrations?fpr=wmsdpx",
+    "resolved": "https://higgsfield.ai/enterprise-help-center/platform/integrations?fpr=wmsdpx",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "CLI"
+    ]
+  },
+  {
+    "id": 98,
+    "pass": 1,
+    "requested": "https://github.com/mermaid-js/mermaid-cli",
+    "resolved": "https://github.com/mermaid-js/mermaid-cli",
+    "status": "retrieved",
+    "signals": [
+      "CLI"
+    ]
+  },
+  {
+    "id": 98,
+    "pass": 2,
+    "requested": "https://github.com/mermaid-js/mermaid-cli?tab=readme-ov-file",
+    "resolved": "https://github.com/mermaid-js/mermaid-cli?tab=readme-ov-file",
+    "status": "retrieved",
+    "signals": [
+      "CLI"
+    ]
+  },
+  {
+    "id": 99,
+    "pass": 1,
+    "requested": "https://transcriptapi.com/docs",
+    "resolved": "https://transcriptapi.com/docs/",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  },
+  {
+    "id": 100,
+    "pass": 1,
+    "requested": "https://grain.com/",
+    "resolved": "https://grain.com/",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 100,
+    "pass": 2,
+    "requested": "https://developers.grain.com/",
+    "resolved": "https://developers.grain.com/",
+    "status": "retrieved",
+    "signals": [
+      "Token"
+    ]
+  },
+  {
+    "id": 100,
+    "pass": 2,
+    "requested": "https://developers.grain.com/mcp/",
+    "resolved": "https://developers.grain.com/mcp/",
+    "status": "retrieved",
+    "signals": [
+      "MCP"
+    ]
+  }
+]

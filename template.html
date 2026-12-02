@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolkit Readiness · 100 App Research</title>
+<meta name="description" content="Evidence, buildability and verification across 100 potential Composio toolkit integrations.">
+<style>
+:root{color-scheme:light;--ink:#192439;--muted:#4e5b70;--rule:#d7dfeb;--paper:#f4f7fc;--blue:#1e4acb;--navy:#0b1b3c;--mint:#a9f0d1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #4e7dff;outline-offset:4px}header{background:var(--navy);color:#edf3ff;padding:1.1rem clamp(1rem,5vw,4rem) 3rem}header a{color:var(--mint)}.wrap{max-width:83rem;margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid #3a4b70}.nav strong,.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.85rem}.nav nav{display:flex;gap:1.2rem;flex-wrap:wrap}.intro{margin:3.5rem 0 2rem;max-width:55rem}.eyebrow{color:var(--mint)}h1{font-size:clamp(2.7rem,7vw,5.3rem);font-weight:680;line-height:.99;letter-spacing:-.055em;margin:.5rem 0 1.15rem}h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;letter-spacing:-.038em;margin:0 0 .75rem}h3{font-size:1.08rem;line-height:1.35;margin:.3rem 0 .5rem}.lead{font-size:1.19rem;color:#dae6ff;max-width:41rem}.metrics,.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}.metric{border-top:2px solid #637bac;padding:.8rem .35rem}.metric strong{font-size:2.25rem;display:block;line-height:1.2;color:var(--mint)}main{padding:0 clamp(1rem,5vw,4rem) 2rem}section{padding:2.8rem 0;border-bottom:1px solid var(--rule)}section:last-child{border:0}.cards{grid-template-columns:repeat(3,1fr);margin:1.4rem 0}.card{background:white;border:1px solid var(--rule);padding:1rem 1.15rem;border-radius:.6rem}.card p{margin:.35rem 0;color:var(--muted)}.bar-row{display:grid;grid-template-columns:minmax(9rem,17rem) 1fr 3rem;gap:.6rem;align-items:center;margin:.47rem 0;font-size:.9rem}.bar{background:#e2e9f8;border-radius:.25rem;height:.6rem}.bar i{background:var(--blue);height:100%;display:block;border-radius:.25rem}.controls{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end;margin:1.25rem 0 .7rem}.controls label{display:grid;gap:.2rem;color:var(--muted);font-size:.88rem}input,select,button{font:inherit;color:var(--ink);background:white;border:1px solid #a7b5cd;border-radius:.35rem;padding:.48rem .7rem;max-width:100%}button{color:var(--blue);cursor:pointer}.tablebox{overflow:auto;max-height:40rem;border:1px solid var(--rule);border-radius:.5rem;background:white}table{border-collapse:separate;border-spacing:0;width:100%;min-width:57rem;font-size:.9rem}td,th{vertical-align:top;text-align:left;padding:.8rem;border-bottom:1px solid #e2e7ef}thead th{position:sticky;top:0;background:#e8eef9;z-index:1}tbody th{min-width:9rem}tbody td:nth-child(5){min-width:11rem}tbody td:nth-child(6){min-width:12rem}small{display:block;color:var(--muted);font-size:.84rem;font-weight:400;margin-top:.3rem}details ul{padding-left:1.1rem;overflow-wrap:anywhere}summary{cursor:pointer;color:var(--blue)}.badge{display:inline-block;border-radius:.3rem;padding:.12rem .42rem;background:#e4ebfa}.pilot{background:#d2f2e4}.outreach{background:#f5dfed}.conditional{background:#fff0cf}.muted{color:var(--muted)}.number{font-size:1.3rem;font-weight:750}pre{background:var(--navy);color:#edf3ff;padding:1rem;border-radius:.4rem;overflow:auto}footer{padding:1rem 0;color:var(--muted)}
+@media(max-width:740px){.cards{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.intro{margin-top:2.4rem}.bar-row{grid-template-columns:minmax(8rem,1.3fr) 1fr 2.4rem}.controls input{width:100%}}@media print{.tablebox{max-height:none;overflow:visible}table{min-width:0;font-size:8pt}td,th{padding:.25rem}.controls,nav{display:none}header{background:white;color:black;padding:1rem}header a,.eyebrow,.metric strong,.lead{color:black}section{padding:1rem 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="nav"><strong>Composio take-home · AI Product Ops</strong><nav aria-label="Case study sections"><a href="#findings">Findings</a><a href="#matrix">App matrix</a><a href="#workflow">Pipeline</a><a href="#verification">Verification</a></nav></div>
+<div class="intro"><div class="eyebrow">Integration research · December 2026</div><h1>Which apps are ready for an agent toolkit?</h1>
+<p class="lead">A documentation-based assessment of {{TOTAL}} apps. Start with apps that offer a test environment or scoped credentials, and treat production approval as a separate milestone.</p></div>
+<div class="metrics"><div class="metric"><strong>{{PILOT}}</strong>Pilot candidates</div><div class="metric"><strong>{{CONDITIONAL}}</strong>Conditional builds</div><div class="metric"><strong>{{OUTREACH}}</strong>Vendor outreach</div><div class="metric"><strong>{{RESEARCH}}</strong>Research needed</div></div>
+</div></header>
+<main class="wrap">
+<section id="findings"><h2>What the 100 apps show</h2>
+<div class="cards">
+<div class="card"><h3>{{AUTH}}</h3><p>Auth can overlap. Plan for both delegated authorization and scoped credentials.</p></div>
+<div class="card"><h3>{{ACCESS}}</h3><p>Free, trial and local paths are grouped here for prototyping. The matrix keeps each access type distinct.</p></div>
+<div class="card"><h3>{{GATE}}</h3><p>{{UNKNOWN}} apps have unconfirmed access. Keep these outside an unconditional build queue.</p></div>
+</div>
+<h3>Apps with a free, trial or local developer path</h3>{{BARS}}
+<p><strong>Check coverage before building.</strong> {{CATALOG}} of the 100 apps matched an entry in <a href="https://docs.composio.dev/toolkits">Composio’s public toolkit catalog</a> by name or slug. Reuse existing Linear, GitHub and Firecrawl actions as pilot benchmarks. For WooCommerce, validate a local catalog and order read, then check alternate catalog names and customer demand before building. An unmatched name is a research lead.</p>
+<p><strong>Ask before committing.</strong> Ask DealCloud and PitchBook for test accounts, approved scopes and distribution terms. For Google Ads and Plaid, verify production approval independently from sandbox access.</p>
+</section>
+<section id="matrix"><h2>Evidence matrix</h2><p class="muted">{{RETRIEVED}} of {{TOTAL}} apps returned at least one readable source. A retrieved page may only support part of a row. “Not established” leaves MCP availability open.</p>
+<div class="controls"><label>Search apps or claims<input id="search" type="search" placeholder="e.g. OAuth2, Plaid"></label><label>Category<select id="category"><option value="">All categories</option>{{CATEGORY_OPTIONS}}</select></label><label>Verdict<select id="verdict"><option value="">All verdicts</option>{{VERDICT_OPTIONS}}</select></label><button id="download" type="button">Download JSON</button></div>
+<p id="shown" class="muted" aria-live="polite">{{TOTAL}} apps shown</p>
+<div class="tablebox" tabindex="0" aria-label="App research results"><table><thead><tr><th>App &amp; description</th><th>Category</th><th>Auth</th><th>Access</th><th>API &amp; MCP</th><th>Verdict &amp; blocker</th><th>Evidence</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
+</section>
+<section id="workflow"><h2>How to reproduce it</h2><p>Start with the assignment manifest and AI-drafted claims. The pipeline records public documentation retrieval and signals, merges explicit review updates, and generates the same matrix and audit scores. Run live mode to refresh the known sources. No paid app accounts are needed.</p>
+<pre><code>python3 research.py
+python3 render.py
+python3 research.py --live --ids 31 41 60 82 92</code></pre>
+<p>{{SOURCE}}</p><p class="muted">Human judgement is needed to resolve product identity, check plan and production eligibility, and confirm that official MCP actions cover the proposed toolkit. Pilot means worth testing. Conditional means an identified prerequisite needs validation. Outreach needs vendor provisioning. Research needs clearer evidence.</p>
+</section>
+<section id="verification"><h2>Verification on the same {{AUDIT_SIZE}} claims</h2>
+<p class="number">{{BEFORE}}/{{AUDIT_SIZE}} first pass → {{AFTER}}/{{AUDIT_SIZE}} after targeted documentation checks</p>
+<p>This diagnostic sample deliberately includes likely failure cases. The reference sources informed the corrections, so the score measures corrections on these claims. Independent candidate review and API execution are pending.</p>
+<div class="tablebox" tabindex="0" aria-label="Verification claims"><table><thead><tr><th>App</th><th>Field</th><th>First pass</th><th>After review</th><th>Evidence</th></tr></thead><tbody>{{AUDIT}}</tbody></table></div>
+<p>Page access can fail or return sparse text. A token mention can describe a different product or flow. Keep the gap visible and verify the exact credential, environment and action before committing to build.</p>
+</section>
+<footer>100 app toolkit assessment · Prepared for the Composio AI Product Ops take-home</footer></main>
+<script id="research-data" type="application/json">{{DATA}}</script>
+<script>
+const search=document.querySelector("#search"), category=document.querySelector("#category"), verdict=document.querySelector("#verdict");
+const rows=[...document.querySelectorAll("#matrix tbody tr")];
+function filter(){
+  const terms=search.value.trim().toLowerCase().split(/\s+/);
+  let shown=0;
+  for(const row of rows){
+    const matches=terms.every(term=>row.textContent.toLowerCase().includes(term));
+    row.hidden=!(matches&&(!category.value||category.value===row.dataset.category)&&(!verdict.value||verdict.value===row.dataset.verdict));
+    if(!row.hidden) shown++;
+  }
+  document.querySelector("#shown").textContent=shown+" of "+rows.length+" apps shown";
+}
+for(const field of [search,category,verdict]) field.addEventListener("input",filter);
+document.querySelector("#download").addEventListener("click",()=>{
+  const contents=document.querySelector("#research-data").textContent;
+  const url=URL.createObjectURL(new Blob([contents],{type:"application/json"}));
+  const link=document.createElement("a");
+  link.href=url;
+  link.download="toolkit-readiness.json";
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+</script>
+</body></html>

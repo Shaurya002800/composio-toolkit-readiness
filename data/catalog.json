@@ -1,0 +1,806 @@
+[
+  {
+    "id": 1,
+    "app": "Salesforce",
+    "matches": [
+      {
+        "label": "Salesforce",
+        "slug": "salesforce"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "app": "HubSpot",
+    "matches": [
+      {
+        "label": "HubSpot",
+        "slug": "hubspot"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "app": "Pipedrive",
+    "matches": [
+      {
+        "label": "Pipedrive",
+        "slug": "pipedrive"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "app": "Attio",
+    "matches": [
+      {
+        "label": "Attio",
+        "slug": "attio"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "app": "Twenty",
+    "matches": [
+      {
+        "label": "Twenty",
+        "slug": "twenty"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "app": "Podio",
+    "matches": [
+      {
+        "label": "Podio",
+        "slug": "podio"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "app": "Close",
+    "matches": [
+      {
+        "label": "Close",
+        "slug": "close"
+      },
+      {
+        "label": "Close MCP",
+        "slug": "close_mcp"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "app": "Copper",
+    "matches": [
+      {
+        "label": "Copper",
+        "slug": "copper"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "app": "Zendesk",
+    "matches": [
+      {
+        "label": "Zendesk",
+        "slug": "zendesk"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "app": "Intercom",
+    "matches": [
+      {
+        "label": "Intercom",
+        "slug": "intercom"
+      },
+      {
+        "label": "Intercom MCP",
+        "slug": "intercom_mcp"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "app": "Freshdesk",
+    "matches": [
+      {
+        "label": "Freshdesk",
+        "slug": "freshdesk"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "app": "Front",
+    "matches": [
+      {
+        "label": "Front",
+        "slug": "front"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "app": "Pylon",
+    "matches": [
+      {
+        "label": "Pylon MCP",
+        "slug": "pylon_mcp"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "app": "Plain",
+    "matches": [
+      {
+        "label": "Plain",
+        "slug": "plain"
+      },
+      {
+        "label": "Plain MCP",
+        "slug": "plain_mcp"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "app": "Gorgias",
+    "matches": [
+      {
+        "label": "Gorgias",
+        "slug": "gorgias"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "app": "Slack",
+    "matches": [
+      {
+        "label": "Slack",
+        "slug": "slack"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "app": "Twilio",
+    "matches": [
+      {
+        "label": "Twilio",
+        "slug": "twilio"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "app": "Lark (Larksuite)",
+    "matches": [
+      {
+        "label": "Lark",
+        "slug": "lark"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "app": "Pumble",
+    "matches": [
+      {
+        "label": "Pumble",
+        "slug": "pumble"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "app": "Discord",
+    "matches": [
+      {
+        "label": "Discord",
+        "slug": "discord"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "app": "Telegram",
+    "matches": [
+      {
+        "label": "Telegram",
+        "slug": "telegram"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "app": "WhatsApp Business",
+    "matches": [
+      {
+        "label": "WhatsApp",
+        "slug": "whatsapp"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "app": "Aircall",
+    "matches": [
+      {
+        "label": "Aircall",
+        "slug": "aircall"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "app": "Google Ads",
+    "matches": [
+      {
+        "label": "Google Ads",
+        "slug": "googleads"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "app": "Meta Ads",
+    "matches": [
+      {
+        "label": "Meta Ads",
+        "slug": "metaads"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "app": "GoHighLevel",
+    "matches": [
+      {
+        "label": "HighLevel MCP",
+        "slug": "highlevel_mcp"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "app": "Mailchimp",
+    "matches": [
+      {
+        "label": "Mailchimp",
+        "slug": "mailchimp"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "app": "Klaviyo",
+    "matches": [
+      {
+        "label": "Klaviyo",
+        "slug": "klaviyo"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "app": "Pinterest",
+    "matches": [
+      {
+        "label": "Pinterest",
+        "slug": "pinterest"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "app": "SendGrid",
+    "matches": [
+      {
+        "label": "SendGrid",
+        "slug": "sendgrid"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "app": "Shopify",
+    "matches": [
+      {
+        "label": "Shopify",
+        "slug": "shopify"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "app": "BigCommerce",
+    "matches": [
+      {
+        "label": "BigCommerce",
+        "slug": "bigcommerce"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "app": "Gumroad",
+    "matches": [
+      {
+        "label": "Gumroad",
+        "slug": "gumroad"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "app": "DataForSEO",
+    "matches": [
+      {
+        "label": "DataForSEO Instant",
+        "slug": "dataforseo"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "app": "Ahrefs",
+    "matches": [
+      {
+        "label": "Ahrefs Instant",
+        "slug": "ahrefs"
+      },
+      {
+        "label": "Ahrefs MCP",
+        "slug": "ahrefs_mcp"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "app": "MrScraper",
+    "matches": [
+      {
+        "label": "MrScraper Instant",
+        "slug": "mrscraper"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "app": "Apify",
+    "matches": [
+      {
+        "label": "Apify Instant",
+        "slug": "apify"
+      },
+      {
+        "label": "Apify MCP",
+        "slug": "apify_mcp"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "app": "Firecrawl",
+    "matches": [
+      {
+        "label": "Firecrawl Instant",
+        "slug": "firecrawl"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "app": "Bright Data",
+    "matches": [
+      {
+        "label": "Bright Data Instant",
+        "slug": "brightdata"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "app": "Clay",
+    "matches": [
+      {
+        "label": "Clay Instant",
+        "slug": "clay"
+      },
+      {
+        "label": "Clay MCP",
+        "slug": "clay_mcp"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "app": "GitHub",
+    "matches": [
+      {
+        "label": "GitHub",
+        "slug": "github"
+      },
+      {
+        "label": "GitHub MCP",
+        "slug": "github_mcp"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "app": "Vercel",
+    "matches": [
+      {
+        "label": "Vercel",
+        "slug": "vercel"
+      },
+      {
+        "label": "Vercel MCP",
+        "slug": "vercel_mcp"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "app": "Netlify",
+    "matches": [
+      {
+        "label": "Netlify MCP",
+        "slug": "netlify_mcp"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "app": "Cloudflare",
+    "matches": [
+      {
+        "label": "Cloudflare",
+        "slug": "cloudflare"
+      },
+      {
+        "label": "Cloudflare MCP",
+        "slug": "cloudflare_mcp"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "app": "Supabase",
+    "matches": [
+      {
+        "label": "Supabase",
+        "slug": "supabase"
+      },
+      {
+        "label": "Supabase MCP",
+        "slug": "supabase_mcp"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "app": "Neo4j",
+    "matches": [
+      {
+        "label": "Neo4J",
+        "slug": "neo4j"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "app": "Snowflake",
+    "matches": [
+      {
+        "label": "Snowflake",
+        "slug": "snowflake"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "app": "Datadog",
+    "matches": [
+      {
+        "label": "Datadog",
+        "slug": "datadog"
+      },
+      {
+        "label": "Datadog MCP",
+        "slug": "datadog_mcp"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "app": "Sentry",
+    "matches": [
+      {
+        "label": "Sentry",
+        "slug": "sentry"
+      },
+      {
+        "label": "Sentry MCP",
+        "slug": "sentry_mcp"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "app": "Notion",
+    "matches": [
+      {
+        "label": "Notion",
+        "slug": "notion"
+      },
+      {
+        "label": "Notion MCP",
+        "slug": "notion_mcp"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "app": "Airtable",
+    "matches": [
+      {
+        "label": "Airtable",
+        "slug": "airtable"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "app": "Linear",
+    "matches": [
+      {
+        "label": "Linear",
+        "slug": "linear"
+      },
+      {
+        "label": "Linear MCP",
+        "slug": "linear_mcp"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "app": "Jira",
+    "matches": [
+      {
+        "label": "Jira",
+        "slug": "jira"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "app": "Asana",
+    "matches": [
+      {
+        "label": "Asana",
+        "slug": "asana"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "app": "Monday.com",
+    "matches": [
+      {
+        "label": "Monday",
+        "slug": "monday"
+      },
+      {
+        "label": "Monday MCP",
+        "slug": "monday_mcp"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "app": "ClickUp",
+    "matches": [
+      {
+        "label": "ClickUp",
+        "slug": "clickup"
+      },
+      {
+        "label": "ClickUp MCP",
+        "slug": "clickup_mcp"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "app": "Coda",
+    "matches": [
+      {
+        "label": "Coda",
+        "slug": "coda"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "app": "Smartsheet",
+    "matches": [
+      {
+        "label": "Smartsheet",
+        "slug": "smartsheet"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "app": "Harvest",
+    "matches": [
+      {
+        "label": "Harvest",
+        "slug": "harvest"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "app": "Stripe",
+    "matches": [
+      {
+        "label": "Stripe",
+        "slug": "stripe"
+      },
+      {
+        "label": "Stripe MCP",
+        "slug": "stripe_mcp"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "app": "Plaid",
+    "matches": [
+      {
+        "label": "Plaid",
+        "slug": "plaid"
+      },
+      {
+        "label": "Plaid MCP",
+        "slug": "plaid_mcp"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "app": "QuickBooks",
+    "matches": [
+      {
+        "label": "QuickBooks",
+        "slug": "quickbooks"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "app": "Xero",
+    "matches": [
+      {
+        "label": "Xero",
+        "slug": "xero"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "app": "Brex",
+    "matches": [
+      {
+        "label": "Brex",
+        "slug": "brex"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "app": "Ramp",
+    "matches": [
+      {
+        "label": "Ramp",
+        "slug": "ramp"
+      },
+      {
+        "label": "Ramp MCP",
+        "slug": "ramp_mcp"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "app": "PitchBook",
+    "matches": [
+      {
+        "label": "PitchBook",
+        "slug": "pitchbook"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "app": "Fathom",
+    "matches": [
+      {
+        "label": "Fathom",
+        "slug": "fathom"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "app": "Consensus",
+    "matches": [
+      {
+        "label": "Consensus",
+        "slug": "consensus"
+      },
+      {
+        "label": "Consensus MCP",
+        "slug": "consensus_mcp"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "app": "Devin",
+    "matches": [
+      {
+        "label": "Devin MCP",
+        "slug": "devin_mcp"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "app": "higgsfield",
+    "matches": [
+      {
+        "label": "Higgsfield Instant",
+        "slug": "higgsfield"
+      },
+      {
+        "label": "Higgsfield MCP",
+        "slug": "higgsfield_mcp"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "app": "YouTube Transcript",
+    "matches": [
+      {
+        "label": "YouTube Transcript",
+        "slug": "youtube_transcript"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "app": "Grain",
+    "matches": [
+      {
+        "label": "Grain",
+        "slug": "grain"
+      }
+    ]
+  }
+]
