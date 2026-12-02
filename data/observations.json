@@ -111,6 +111,17 @@
     ]
   },
   {
+    "id": 9,
+    "pass": 3,
+    "requested": "https://www.developer.copper.com/introduction/requests.html",
+    "resolved": "https://www.developer.copper.com/introduction/requests.html",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key"
+    ]
+  },
+  {
     "id": 10,
     "pass": 1,
     "requested": "https://api.docs.dealcloud.com/",
@@ -236,6 +247,18 @@
     ]
   },
   {
+    "id": 20,
+    "pass": 3,
+    "requested": "https://developer.gladly.com/rest/index.html",
+    "resolved": "https://developer.gladly.com/rest/index.html",
+    "status": "retrieved",
+    "signals": [
+      "Basic",
+      "REST",
+      "Sandbox"
+    ]
+  },
+  {
     "id": 21,
     "pass": 1,
     "requested": "https://api.slack.com/authentication",
@@ -306,6 +329,27 @@
     "status": "retrieved",
     "signals": [
       "MCP"
+    ]
+  },
+  {
+    "id": 25,
+    "pass": 3,
+    "requested": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "resolved": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "Plan"
+    ]
+  },
+  {
+    "id": 25,
+    "pass": 3,
+    "requested": "https://pumble.com/mcp",
+    "resolved": "https://pumble.com/mcp",
+    "status": "retrieved",
+    "signals": [
+      "API key"
     ]
   },
   {
@@ -404,6 +448,14 @@
     ]
   },
   {
+    "id": 32,
+    "pass": 3,
+    "requested": "https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens",
+    "resolved": "https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
     "id": 33,
     "pass": 1,
     "requested": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access",
@@ -482,6 +534,16 @@
     "resolved": "https://twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
     "status": "insufficient text",
     "signals": []
+  },
+  {
+    "id": 40,
+    "pass": 3,
+    "requested": "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys",
+    "resolved": "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys",
+    "status": "retrieved",
+    "signals": [
+      "API key"
+    ]
   },
   {
     "id": 41,
@@ -620,6 +682,14 @@
     "requested": "https://fanbasis.com/",
     "resolved": "https://fanbasis.com/",
     "status": "no capture returned",
+    "signals": []
+  },
+  {
+    "id": 50,
+    "pass": 3,
+    "requested": "https://fanbasis.com",
+    "resolved": "https://fanbasis.com",
+    "status": "insufficient text",
     "signals": []
   },
   {
@@ -883,6 +953,19 @@
     ]
   },
   {
+    "id": 65,
+    "pass": 3,
+    "requested": "https://supabase.com/docs/guides/api/api-keys",
+    "resolved": "https://supabase.com/docs/guides/api/api-keys",
+    "status": "retrieved",
+    "signals": [
+      "API key",
+      "GraphQL",
+      "REST",
+      "CLI"
+    ]
+  },
+  {
     "id": 66,
     "pass": 1,
     "requested": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
@@ -1015,6 +1098,19 @@
       "API key",
       "Token",
       "MCP"
+    ]
+  },
+  {
+    "id": 73,
+    "pass": 3,
+    "requested": "https://linear.app/developers/graphql?noRedirect=1",
+    "resolved": "https://linear.app/developers/graphql?noRedirect=1",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "API key",
+      "Token",
+      "GraphQL"
     ]
   },
   {
@@ -1218,6 +1314,30 @@
     "signals": []
   },
   {
+    "id": 85,
+    "pass": 3,
+    "requested": "https://www.ipayx.ai/developers/sandbox?lang=en",
+    "resolved": "https://www.ipayx.ai/developers/sandbox?lang=en",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 85,
+    "pass": 3,
+    "requested": "https://www.ipayx.ai/docs/api",
+    "resolved": "https://www.ipayx.ai/docs/api",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
+    "id": 85,
+    "pass": 3,
+    "requested": "https://www.ipayx.ai/docs/mcp-server",
+    "resolved": "https://www.ipayx.ai/docs/mcp-server",
+    "status": "retrieved",
+    "signals": []
+  },
+  {
     "id": 86,
     "pass": 2,
     "requested": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
@@ -1242,6 +1362,26 @@
     "signals": []
   },
   {
+    "id": 86,
+    "pass": 3,
+    "requested": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0?utm_source=stoa-agency",
+    "resolved": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0?utm_source=stoa-agency",
+    "status": "insufficient text",
+    "signals": []
+  },
+  {
+    "id": 86,
+    "pass": 3,
+    "requested": "https://github.com/intuit/quickbooks-online-mcp-server",
+    "resolved": "https://github.com/intuit/quickbooks-online-mcp-server",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "MCP",
+      "Sandbox"
+    ]
+  },
+  {
     "id": 87,
     "pass": 1,
     "requested": "https://developer.xero.com/documentation/guides/oauth2/overview/",
@@ -1256,6 +1396,29 @@
     "resolved": "https://developer.xero.com/documentation/guides/oauth2/overview",
     "status": "insufficient text",
     "signals": []
+  },
+  {
+    "id": 87,
+    "pass": 3,
+    "requested": "https://developer.xero.com/ai",
+    "resolved": "https://developer.xero.com/ai",
+    "status": "retrieved",
+    "signals": [
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": 87,
+    "pass": 3,
+    "requested": "https://developer.xero.com/faq/oauth2",
+    "resolved": "https://developer.xero.com/faq/oauth2",
+    "status": "retrieved",
+    "signals": [
+      "OAuth2",
+      "Token",
+      "MCP"
+    ]
   },
   {
     "id": 88,

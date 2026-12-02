@@ -17,10 +17,15 @@ def link(url, name):
     return f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(name)}</a>'
 
 
-def render_record(row):
+def render_record(row, discovery):
     evidence = "".join(
         f'<li>{link(s["resolved"], s["resolved"].split("/")[2])} · {esc(s["status"])}</li>'
         for s in row["sources"]
+    )
+    discovered_pages = "".join(
+        f'<li>{link(page["url"], "Starting page" if i == 0 else "Discovered page")} · '
+        f'{esc(page["status"])} · {esc(", ".join(page["signals"]) or "no signals")}</li>'
+        for i, page in enumerate(discovery["pages"])
     )
     catalog_matches = ", ".join(match["label"] for match in row["composio_matches"])
     catalog_hint = f'<small>Composio catalog · {esc(catalog_matches)}</small>' if catalog_matches else ""
@@ -34,7 +39,7 @@ def render_record(row):
         f'<small>{esc(row["blocker"])}</small></td>'
         f'<td><details><summary>{esc(row["evidence_status"])}</summary><ul>{evidence}</ul>'
         f'<small>Keyword signals · {esc(", ".join(row["signals"]) or "None captured")}</small>'
-        f'</details></td></tr>'
+        f'<small>Fresh discovery</small><ul>{discovered_pages}</ul></details></td></tr>'
     )
 
 
@@ -71,6 +76,30 @@ def main():
             f'<td>{esc(revised)}<small>{"Match" if after_ok else "Miss"}</small></td>'
             f'<td>{esc(item["note"])} · {link(item["source"], "Source")}</td></tr>'
         )
+    sample = json.loads((ROOT / "data/stratified-review.json").read_text())
+    sampling = json.loads((ROOT / "data/audit-sample.json").read_text())
+    if [item["id"] for item in sample] != sampling["ids"]:
+        raise ValueError("Stratified audit rows must match the frozen sample")
+    unresolved = sum(item["after"] == "Unresolved" for item in sample)
+    comparative = [item for item in sample if item["after"] != "Unresolved"]
+    sample_before = sum(item["before"] == "Supported" for item in comparative)
+    sample_after = sum(item["after"] == "Supported" for item in comparative)
+    sample_rows = "".join(
+        f'<tr><th scope="row">{esc(by_id[item["id"]]["app"])}</th>'
+        f'<td>{esc(item["claim"])}</td><td>{esc(item["before"])}</td>'
+        f'<td>{esc(item["after"])}</td>'
+        f'<td>{esc(item["note"])} · {link(item["source"], "Primary source")}'
+        + (f' · {link(item["support"], "Second source")}' if "support" in item else "")
+        + '</td></tr>'
+        for item in sample
+    )
+    discovery = json.loads((ROOT / "data/discovery-run.json").read_text())
+    discovered_apps = sum(any(page["status"] == "readable" for page in row["pages"]) for row in discovery)
+    followed_links = sum(len(row["pages"]) - 1 for row in discovery)
+    with_initial_auth = sum(bool(set(row["pages"][0]["signals"]) & {"OAuth2", "API key", "Token", "Basic", "JWT"})
+                            for row in discovery)
+    with_followup_auth = sum(bool(row["candidates"]["auth"]) for row in discovery)
+    discovery_by_id = {row["id"]: row for row in discovery}
     bars = "".join(
         f'<div class="bar-row"><span>{esc(c)}</span>'
         f'<div class="bar" aria-hidden="true"><i style="width:{n*10}%"></i></div><strong>{n}/10</strong></div>'
@@ -88,8 +117,13 @@ def main():
         "UNKNOWN": access_counts["Unknown"], "BEFORE": scores["before"],
         "AFTER": scores["after"], "AUDIT_SIZE": len(audit), "BARS": bars,
         "CATEGORY_OPTIONS": options_html, "VERDICT_OPTIONS": verdict_options,
-        "ROWS": "".join(render_record(r) for r in rows), "AUDIT": "".join(audit_rows),
-        "SOURCE": source, "DATA": json.dumps(rows, ensure_ascii=False).replace("<", "\\u003c"),
+        "ROWS": "".join(render_record(r, discovery_by_id[r["id"]]) for r in rows), "AUDIT": "".join(audit_rows),
+        "SOURCE": source, "STRATIFIED_AUDIT": sample_rows, "STRATIFIED_BEFORE": sample_before,
+        "STRATIFIED_AFTER": sample_after, "SCORABLE": len(comparative), "UNRESOLVED": unresolved,
+        "DISCOVERY_READABLE": discovered_apps, "DISCOVERY_LINKS": followed_links,
+        "INITIAL_AUTH_SIGNALS": with_initial_auth, "FOLLOWUP_AUTH_SIGNALS": with_followup_auth,
+        "DISCOVERY_DATA": json.dumps(discovery, ensure_ascii=False).replace("<", "\\u003c"),
+        "DATA": json.dumps(rows, ensure_ascii=False).replace("<", "\\u003c"),
     }
     output = (ROOT / "template.html").read_text()
     for key, value in replacements.items():

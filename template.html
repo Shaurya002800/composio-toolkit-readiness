@@ -28,26 +28,37 @@
 <h3>Apps with a free, trial or local developer path</h3>{{BARS}}
 <p><strong>Check coverage before building.</strong> {{CATALOG}} of the 100 apps matched an entry in <a href="https://docs.composio.dev/toolkits">Composio’s public toolkit catalog</a> by name or slug. Reuse existing Linear, GitHub and Firecrawl actions as pilot benchmarks. For WooCommerce, validate a local catalog and order read, then check alternate catalog names and customer demand before building. An unmatched name is a research lead.</p>
 <p><strong>Ask before committing.</strong> Ask DealCloud and PitchBook for test accounts, approved scopes and distribution terms. For Google Ads and Plaid, verify production approval independently from sandbox access.</p>
-</section>
+<h3>Recommended first validation for each decision</h3>
+<div class="cards">
+<div class="card"><h3>Reuse · Pumble</h3><p>Compare the existing Composio listing and vendor MCP for a read-only action such as listing channels. Check whether messages and reactions add meaningful coverage before proposing new tools.</p></div>
+<div class="card"><h3>Pilot · WooCommerce</h3><p>Verify a sandbox product-list read with a read-only key from a local store. Check catalog aliases, then scope products and orders before extending to writes.</p></div>
+<div class="card"><h3>Verify eligibility · Google Ads</h3><p>Use a test account to list campaigns. Separately verify the Cloud project’s production access level and compare Google’s MCP with the existing catalog entry.</p></div>
+</div></section>
 <section id="matrix"><h2>Evidence matrix</h2><p class="muted">{{RETRIEVED}} of {{TOTAL}} apps returned at least one readable source. A retrieved page may only support part of a row. “Not established” leaves MCP availability open.</p>
 <div class="controls"><label>Search apps or claims<input id="search" type="search" placeholder="e.g. OAuth2, Plaid"></label><label>Category<select id="category"><option value="">All categories</option>{{CATEGORY_OPTIONS}}</select></label><label>Verdict<select id="verdict"><option value="">All verdicts</option>{{VERDICT_OPTIONS}}</select></label><button id="download" type="button">Download JSON</button></div>
 <p id="shown" class="muted" aria-live="polite">{{TOTAL}} apps shown</p>
 <div class="tablebox" tabindex="0" aria-label="App research results"><table><thead><tr><th>App &amp; description</th><th>Category</th><th>Auth</th><th>Access</th><th>API &amp; MCP</th><th>Verdict &amp; blocker</th><th>Evidence</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
 </section>
-<section id="workflow"><h2>How to reproduce it</h2><p>Start with the assignment manifest and AI-drafted claims. The pipeline records public documentation retrieval and signals, merges explicit review updates, and generates the same matrix and audit scores. Run live mode to refresh the known sources. No paid app accounts are needed.</p>
-<pre><code>python3 research.py
-python3 render.py
-python3 research.py --live --ids 31 41 60 82 92</code></pre>
+<section id="workflow"><h2>How to reproduce it</h2><p>Discovery starts with app names and documentation URLs. It fetches each starting page, follows one relevant same-host link when available, and emits candidate fields with URLs. The 100-app run found readable text for {{DISCOVERY_READABLE}} apps and followed {{DISCOVERY_LINKS}} additional links. The extra pages raised the number of apps with authentication signals from {{INITIAL_AUTH_SIGNALS}} to {{FOLLOWUP_AUTH_SIGNALS}}. Those signals point to evidence for review. The matrix retains the fetched pages alongside the reviewed claims.</p>
+<pre><code>python3 discover.py --ids 25 31 41 82
+python3 research.py
+python3 render.py</code></pre>
+<p><button id="download-discovery" type="button">Download the 100-app discovery run</button></p>
 <p>{{SOURCE}}</p><p class="muted">Human judgement is needed to resolve product identity, check plan and production eligibility, and confirm that official MCP actions cover the proposed toolkit. Pilot means worth testing. Conditional means an identified prerequisite needs validation. Outreach needs vendor provisioning. Research needs clearer evidence.</p>
 </section>
-<section id="verification"><h2>Verification on the same {{AUDIT_SIZE}} claims</h2>
+<section id="verification"><h2>Verification across all ten categories</h2>
+<p class="number">{{STRATIFIED_BEFORE}}/{{SCORABLE}} supported in the published draft → {{STRATIFIED_AFTER}}/{{SCORABLE}} after review · {{UNRESOLVED}} unresolved</p>
+<p>One app from each category was selected with a fixed seed against the published draft. A Codex reviewer read the underlying vendor sources and compared one concrete claim per app. Partial claims count as unsupported; unresolved claims are reported separately. The sources also informed the revisions, so this comparison measures repairs on the sample. No candidate human review or authenticated app calls are claimed.</p>
+<div class="tablebox" tabindex="0" aria-label="Stratified verification sample"><table><thead><tr><th>App</th><th>Claim</th><th>Published draft</th><th>Revised</th><th>Evidence</th></tr></thead><tbody>{{STRATIFIED_AUDIT}}</tbody></table></div>
+<h3 style="margin-top:1.5rem">Earlier targeted audit · {{AUDIT_SIZE}} claims</h3>
 <p class="number">{{BEFORE}}/{{AUDIT_SIZE}} first pass → {{AFTER}}/{{AUDIT_SIZE}} after targeted documentation checks</p>
-<p>This diagnostic sample deliberately includes likely failure cases. The reference sources informed the corrections, so the score measures corrections on these claims. Independent candidate review and API execution are pending.</p>
+<p>This diagnostic sample deliberately includes likely failure cases. The reference sources informed the corrections, so the score measures corrections on these claims. This earlier check was also AI-assisted.</p>
 <div class="tablebox" tabindex="0" aria-label="Verification claims"><table><thead><tr><th>App</th><th>Field</th><th>First pass</th><th>After review</th><th>Evidence</th></tr></thead><tbody>{{AUDIT}}</tbody></table></div>
 <p>Page access can fail or return sparse text. A token mention can describe a different product or flow. Keep the gap visible and verify the exact credential, environment and action before committing to build.</p>
 </section>
 <footer>100 app toolkit assessment · Prepared for the Composio AI Product Ops take-home</footer></main>
 <script id="research-data" type="application/json">{{DATA}}</script>
+<script id="discovery-data" type="application/json">{{DISCOVERY_DATA}}</script>
 <script>
 const search=document.querySelector("#search"), category=document.querySelector("#category"), verdict=document.querySelector("#verdict");
 const rows=[...document.querySelectorAll("#matrix tbody tr")];
@@ -62,14 +73,16 @@ function filter(){
   document.querySelector("#shown").textContent=shown+" of "+rows.length+" apps shown";
 }
 for(const field of [search,category,verdict]) field.addEventListener("input",filter);
-document.querySelector("#download").addEventListener("click",()=>{
-  const contents=document.querySelector("#research-data").textContent;
+function download(dataId, filename){
+  const contents=document.querySelector(dataId).textContent;
   const url=URL.createObjectURL(new Blob([contents],{type:"application/json"}));
   const link=document.createElement("a");
   link.href=url;
-  link.download="toolkit-readiness.json";
+  link.download=filename;
   link.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
-});
+}
+document.querySelector("#download").addEventListener("click",()=>download("#research-data","toolkit-readiness.json"));
+document.querySelector("#download-discovery").addEventListener("click",()=>download("#discovery-data","discovery-run.json"));
 </script>
 </body></html>

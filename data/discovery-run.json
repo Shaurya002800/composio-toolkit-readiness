@@ -1,0 +1,4562 @@
+[
+  {
+    "id": 1,
+    "app": "Salesforce",
+    "seed": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
+    "pages": [
+      {
+        "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
+        "status": "HTTP 403",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 2,
+    "app": "HubSpot",
+    "seed": "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+    "pages": [
+      {
+        "url": "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/oauth-quickstart-guide",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/oauth-quickstart-guide"
+        ],
+        "Token": [
+          "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+          "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/oauth-quickstart-guide"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+          "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/oauth-quickstart-guide"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 3,
+    "app": "Pipedrive",
+    "seed": "https://developers.pipedrive.com/docs/api/v1",
+    "pages": [
+      {
+        "url": "https://developers.pipedrive.com/docs/api/v1",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Sandbox"
+        ]
+      },
+      {
+        "url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://developers.pipedrive.com/docs/api/v1",
+          "https://developers.pipedrive.com/docs/api/v1/Oauth"
+        ],
+        "Token": [
+          "https://developers.pipedrive.com/docs/api/v1/Oauth"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Sandbox": [
+          "https://developers.pipedrive.com/docs/api/v1"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 4,
+    "app": "Attio",
+    "seed": "https://docs.attio.com/rest-api/overview",
+    "pages": [
+      {
+        "url": "https://docs.attio.com/rest-api/overview",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "JWT",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://docs.attio.com/mcp/overview",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "REST",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.attio.com/mcp/overview"
+        ],
+        "JWT": [
+          "https://docs.attio.com/rest-api/overview",
+          "https://docs.attio.com/mcp/overview"
+        ],
+        "OAuth2": [
+          "https://docs.attio.com/rest-api/overview"
+        ],
+        "Token": [
+          "https://docs.attio.com/rest-api/overview"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://docs.attio.com/mcp/overview"
+        ],
+        "REST": [
+          "https://docs.attio.com/rest-api/overview",
+          "https://docs.attio.com/mcp/overview"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.attio.com/mcp/overview"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 5,
+    "app": "Twenty",
+    "seed": "https://docs.twenty.com/developers/extend/capabilities/apis",
+    "pages": [
+      {
+        "url": "https://docs.twenty.com/developers/extend/api",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "GraphQL",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.twenty.com/developers/extend/oauth",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "JWT",
+          "REST",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.twenty.com/developers/extend/api",
+          "https://docs.twenty.com/developers/extend/oauth"
+        ],
+        "JWT": [
+          "https://docs.twenty.com/developers/extend/api",
+          "https://docs.twenty.com/developers/extend/oauth"
+        ],
+        "OAuth2": [
+          "https://docs.twenty.com/developers/extend/oauth"
+        ],
+        "Token": [
+          "https://docs.twenty.com/developers/extend/oauth"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.twenty.com/developers/extend/api",
+          "https://docs.twenty.com/developers/extend/oauth"
+        ],
+        "GraphQL": [
+          "https://docs.twenty.com/developers/extend/api"
+        ],
+        "REST": [
+          "https://docs.twenty.com/developers/extend/api",
+          "https://docs.twenty.com/developers/extend/oauth"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 6,
+    "app": "Podio",
+    "seed": "https://developers.podio.com/authentication",
+    "pages": [
+      {
+        "url": "https://developers.podio.com/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token"
+        ]
+      },
+      {
+        "url": "https://developers.podio.com/api-key",
+        "status": "readable",
+        "signals": [
+          "API key"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.podio.com/authentication",
+          "https://developers.podio.com/api-key"
+        ],
+        "OAuth2": [
+          "https://developers.podio.com/authentication"
+        ],
+        "Token": [
+          "https://developers.podio.com/authentication"
+        ]
+      },
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 7,
+    "app": "Zoho CRM",
+    "seed": "https://zoho.com/crm/developer/docs/api/v8/",
+    "pages": [
+      {
+        "url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 8,
+    "app": "Close",
+    "seed": "https://developer.close.com/topics/authentication/",
+    "pages": [
+      {
+        "url": "https://developer.close.com/api/overview/api-key-authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Basic",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developer.close.com/api/overview/oauth-authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.close.com/api/overview/api-key-authentication",
+          "https://developer.close.com/api/overview/oauth-authentication"
+        ],
+        "Basic": [
+          "https://developer.close.com/api/overview/api-key-authentication"
+        ],
+        "OAuth2": [
+          "https://developer.close.com/api/overview/oauth-authentication"
+        ],
+        "Token": [
+          "https://developer.close.com/api/overview/oauth-authentication"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://developer.close.com/api/overview/api-key-authentication",
+          "https://developer.close.com/api/overview/oauth-authentication"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 9,
+    "app": "Copper",
+    "seed": "https://developer.copper.com/",
+    "pages": [
+      {
+        "url": "https://developer.copper.com/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developer.copper.com/introduction/authentication.html",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.copper.com/introduction/authentication.html"
+        ],
+        "OAuth2": [
+          "https://developer.copper.com/",
+          "https://developer.copper.com/introduction/authentication.html"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://developer.copper.com/",
+          "https://developer.copper.com/introduction/authentication.html"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 10,
+    "app": "DealCloud",
+    "seed": "https://api.docs.dealcloud.com/",
+    "pages": [
+      {
+        "url": "https://api.docs.dealcloud.com/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://api.docs.dealcloud.com/mcp/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "REST",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://api.docs.dealcloud.com/",
+          "https://api.docs.dealcloud.com/mcp/authentication"
+        ],
+        "OAuth2": [
+          "https://api.docs.dealcloud.com/mcp/authentication"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://api.docs.dealcloud.com/mcp/authentication"
+        ],
+        "REST": [
+          "https://api.docs.dealcloud.com/",
+          "https://api.docs.dealcloud.com/mcp/authentication"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 11,
+    "app": "Zendesk",
+    "seed": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "pages": [
+      {
+        "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic"
+        ]
+      },
+      {
+        "url": "https://developer.zendesk.com/documentation/authentication/oauth-vs-api-tokens/",
+        "status": "readable",
+        "signals": [
+          "Token"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://developer.zendesk.com/api-reference/introduction/security-and-auth/"
+        ],
+        "Token": [
+          "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+          "https://developer.zendesk.com/documentation/authentication/oauth-vs-api-tokens/"
+        ]
+      },
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 12,
+    "app": "Intercom",
+    "seed": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "pages": [
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://developers.intercom.com/docs/guides/mcp",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "REST",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication"
+        ],
+        "Token": [
+          "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+          "https://developers.intercom.com/docs/guides/mcp"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+          "https://developers.intercom.com/docs/guides/mcp"
+        ],
+        "REST": [
+          "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+          "https://developers.intercom.com/docs/guides/mcp"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developers.intercom.com/docs/guides/mcp"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 13,
+    "app": "Freshdesk",
+    "seed": "https://developers.freshdesk.com/api/",
+    "pages": [
+      {
+        "url": "https://developers.freshdesk.com/api/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.freshdesk.com/api/"
+        ],
+        "OAuth2": [
+          "https://developers.freshdesk.com/api/"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://developers.freshdesk.com/api/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 14,
+    "app": "Front",
+    "seed": "https://dev.frontapp.com/docs/authentication",
+    "pages": [
+      {
+        "url": "https://dev.frontapp.com/docs/authentication",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/oauth",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Basic",
+          "REST",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://dev.frontapp.com/docs/oauth"
+        ],
+        "OAuth2": [
+          "https://dev.frontapp.com/docs/oauth"
+        ],
+        "Token": [
+          "https://dev.frontapp.com/docs/authentication",
+          "https://dev.frontapp.com/docs/oauth"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://dev.frontapp.com/docs/authentication",
+          "https://dev.frontapp.com/docs/oauth"
+        ],
+        "REST": [
+          "https://dev.frontapp.com/docs/oauth"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 15,
+    "app": "Pylon",
+    "seed": "https://docs.usepylon.com/",
+    "pages": [
+      {
+        "url": "https://docs.usepylon.com/pylon-docs",
+        "status": "readable",
+        "signals": []
+      },
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/knowledge-base/custom-authentication",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 16,
+    "app": "LiveAgent",
+    "seed": "https://support.liveagent.com/343016-API",
+    "pages": [
+      {
+        "url": "https://support.liveagent.com/343016-API",
+        "status": "HTTP 404",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 17,
+    "app": "Plain",
+    "seed": "https://plain.com/docs/api-reference/graphql/overview",
+    "pages": [
+      {
+        "url": "https://plain.com/docs/api-reference/graphql/overview",
+        "status": "HTTP 404",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 18,
+    "app": "Help Scout",
+    "seed": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "pages": [
+      {
+        "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 19,
+    "app": "Gorgias",
+    "seed": "https://developers.gorgias.com/reference/authentication",
+    "pages": [
+      {
+        "url": "https://developers.gorgias.com/reference/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://developers.gorgias.com/docs/set-up-oauth2-app-store",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Sandbox"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.gorgias.com/reference/authentication",
+          "https://developers.gorgias.com/docs/set-up-oauth2-app-store"
+        ],
+        "OAuth2": [
+          "https://developers.gorgias.com/reference/authentication",
+          "https://developers.gorgias.com/docs/set-up-oauth2-app-store"
+        ],
+        "Token": [
+          "https://developers.gorgias.com/docs/set-up-oauth2-app-store"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://developers.gorgias.com/reference/authentication"
+        ]
+      },
+      "access": {
+        "Sandbox": [
+          "https://developers.gorgias.com/docs/set-up-oauth2-app-store"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 20,
+    "app": "Gladly",
+    "seed": "https://developer.gladly.com/rest/",
+    "pages": [
+      {
+        "url": "https://developer.gladly.com/rest/",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 21,
+    "app": "Slack",
+    "seed": "https://api.slack.com/authentication",
+    "pages": [
+      {
+        "url": "https://docs.slack.dev/authentication/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.slack.dev/authentication/installing-with-oauth/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "REST",
+          "Approval",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://docs.slack.dev/authentication/",
+          "https://docs.slack.dev/authentication/installing-with-oauth/"
+        ],
+        "Token": [
+          "https://docs.slack.dev/authentication/",
+          "https://docs.slack.dev/authentication/installing-with-oauth/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.slack.dev/authentication/",
+          "https://docs.slack.dev/authentication/installing-with-oauth/"
+        ],
+        "REST": [
+          "https://docs.slack.dev/authentication/installing-with-oauth/"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.slack.dev/authentication/installing-with-oauth/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 22,
+    "app": "Twilio",
+    "seed": "https://twilio.com/docs/iam/api-keys",
+    "pages": [
+      {
+        "url": "https://www.twilio.com:443/docs/iam/api-keys",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://www.twilio.com:443/docs/iam/api-keys/restricted-api-keys",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://www.twilio.com:443/docs/iam/api-keys",
+          "https://www.twilio.com:443/docs/iam/api-keys/restricted-api-keys"
+        ],
+        "Token": [
+          "https://www.twilio.com:443/docs/iam/api-keys",
+          "https://www.twilio.com:443/docs/iam/api-keys/restricted-api-keys"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://www.twilio.com:443/docs/iam/api-keys"
+        ],
+        "REST": [
+          "https://www.twilio.com:443/docs/iam/api-keys",
+          "https://www.twilio.com:443/docs/iam/api-keys/restricted-api-keys"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 23,
+    "app": "Zoho Cliq",
+    "seed": "https://zoho.com/cliq/help/restapi/v2/",
+    "pages": [
+      {
+        "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/#overview",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/#overview",
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/"
+        ],
+        "Token": [
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/#overview",
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/#overview",
+          "https://www.zoho.com/cliq/help/restapi/v3/introduction/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 24,
+    "app": "Lark (Larksuite)",
+    "seed": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token",
+    "pages": [
+      {
+        "url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 25,
+    "app": "Pumble",
+    "seed": "https://pumble.com/help/",
+    "pages": [
+      {
+        "url": "https://pumble.com/help/",
+        "status": "readable",
+        "signals": [
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+        "status": "readable",
+        "signals": [
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "CLI": [
+          "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/"
+        ],
+        "MCP": [
+          "https://pumble.com/help/",
+          "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 26,
+    "app": "Discord",
+    "seed": "https://discord.com/developers/docs/reference",
+    "pages": [
+      {
+        "url": "https://docs.discord.com/developers/reference",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Basic",
+          "JWT",
+          "REST",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://docs.discord.com/developers/topics/oauth2",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Basic",
+          "JWT",
+          "REST",
+          "Plan",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.discord.com/developers/reference"
+        ],
+        "Basic": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ],
+        "JWT": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ],
+        "OAuth2": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ],
+        "Token": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.discord.com/developers/topics/oauth2"
+        ],
+        "Plan": [
+          "https://docs.discord.com/developers/reference",
+          "https://docs.discord.com/developers/topics/oauth2"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 27,
+    "app": "Telegram",
+    "seed": "https://core.telegram.org/bots/api",
+    "pages": [
+      {
+        "url": "https://core.telegram.org/bots/api",
+        "status": "readable",
+        "signals": [
+          "Plan",
+          "Approval"
+        ]
+      },
+      {
+        "url": "https://core.telegram.org/bots/telegram-login",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic",
+          "JWT"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://core.telegram.org/bots/telegram-login"
+        ],
+        "JWT": [
+          "https://core.telegram.org/bots/telegram-login"
+        ],
+        "Token": [
+          "https://core.telegram.org/bots/telegram-login"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Approval": [
+          "https://core.telegram.org/bots/api"
+        ],
+        "Plan": [
+          "https://core.telegram.org/bots/api"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 28,
+    "app": "WhatsApp Business",
+    "seed": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Token": [
+          "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Approval": [
+          "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 29,
+    "app": "Aircall",
+    "seed": "https://developer.aircall.io/api-references/",
+    "pages": [
+      {
+        "url": "https://developers.aircall.io/api-references",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Basic",
+          "REST",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developers.aircall.io/images/api-references/authentication/oauth-e7de2c2f.png",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.aircall.io/api-references"
+        ],
+        "Basic": [
+          "https://developers.aircall.io/api-references"
+        ],
+        "OAuth2": [
+          "https://developers.aircall.io/api-references"
+        ],
+        "Token": [
+          "https://developers.aircall.io/api-references"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://developers.aircall.io/api-references"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://developers.aircall.io/api-references"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 30,
+    "app": "Vonage",
+    "seed": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+    "pages": [
+      {
+        "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Basic",
+          "JWT",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://developer.vonage.com/en/messages/technical-details",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Basic",
+          "JWT",
+          "Sandbox",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.vonage.com/en/getting-started/concepts/authentication",
+          "https://developer.vonage.com/en/messages/technical-details"
+        ],
+        "Basic": [
+          "https://developer.vonage.com/en/getting-started/concepts/authentication",
+          "https://developer.vonage.com/en/messages/technical-details"
+        ],
+        "JWT": [
+          "https://developer.vonage.com/en/getting-started/concepts/authentication",
+          "https://developer.vonage.com/en/messages/technical-details"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developer.vonage.com/en/getting-started/concepts/authentication"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developer.vonage.com/en/messages/technical-details"
+        ],
+        "Sandbox": [
+          "https://developer.vonage.com/en/messages/technical-details"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 31,
+    "app": "Google Ads",
+    "seed": "https://developers.google.com/google-ads/api/docs/access-levels",
+    "pages": [
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+        "status": "readable",
+        "signals": [
+          "Approval",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "JWT",
+          "REST",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "JWT": [
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ],
+        "OAuth2": [
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ],
+        "Token": [
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ],
+        "MCP": [
+          "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ],
+        "REST": [
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+          "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 32,
+    "app": "Meta Ads",
+    "seed": "https://developers.facebook.com/docs/marketing-apis/",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+        "status": "readable",
+        "signals": [
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Token": [
+          "https://developers.facebook.com/documentation/ads-commerce/marketing-api"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Approval": [
+          "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization"
+        ],
+        "Plan": [
+          "https://developers.facebook.com/documentation/ads-commerce/marketing-api"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 33,
+    "app": "LinkedIn Ads",
+    "seed": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access",
+    "pages": [
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11"
+        ],
+        "Token": [
+          "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Approval": [
+          "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 34,
+    "app": "GoHighLevel",
+    "seed": "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc",
+    "pages": [
+      {
+        "url": "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html"
+        ],
+        "MCP": [
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html",
+          "https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/index.html"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 35,
+    "app": "Mailchimp",
+    "seed": "https://mailchimp.com/developer/marketing/guides/quick-start/",
+    "pages": [
+      {
+        "url": "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request",
+          "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app"
+        ],
+        "OAuth2": [
+          "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app"
+        ],
+        "Token": [
+          "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request",
+          "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app"
+        ],
+        "MCP": [
+          "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request",
+          "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 36,
+    "app": "Klaviyo",
+    "seed": "https://developers.klaviyo.com/en/docs/authenticate_",
+    "pages": [
+      {
+        "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "Plan",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST",
+          "Plan",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ],
+        "Token": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ],
+        "MCP": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ],
+        "REST": [
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ],
+        "Plan": [
+          "https://developers.klaviyo.com/en/docs/authenticate_",
+          "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 37,
+    "app": "systeme.io",
+    "seed": "https://developer.systeme.io/",
+    "pages": [
+      {
+        "url": "https://developer.systeme.io/reference/api",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developer.systeme.io/reference/api",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.systeme.io/reference/api",
+          "https://developer.systeme.io/reference/api"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://developer.systeme.io/reference/api",
+          "https://developer.systeme.io/reference/api"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 38,
+    "app": "Pinterest",
+    "seed": "https://developers.pinterest.com/docs/getting-started/getting-access/",
+    "pages": [
+      {
+        "url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 39,
+    "app": "Threads (Meta)",
+    "seed": "https://developers.facebook.com/docs/threads/",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/documentation/threads",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 40,
+    "app": "SendGrid",
+    "seed": "https://twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+    "pages": [
+      {
+        "url": "https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://www.twilio.com:443/docs/sendgrid/api-reference/api-keys/retrieve-all-api-keys-belonging-to-the-authenticated-user",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+          "https://www.twilio.com:443/docs/sendgrid/api-reference/api-keys/retrieve-all-api-keys-belonging-to-the-authenticated-user"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+          "https://www.twilio.com:443/docs/sendgrid/api-reference/api-keys/retrieve-all-api-keys-belonging-to-the-authenticated-user"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 41,
+    "app": "Shopify",
+    "seed": "https://shopify.dev/docs/api/admin-graphql",
+    "pages": [
+      {
+        "url": "https://shopify.dev/docs/api/admin-graphql/latest",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "GraphQL",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://shopify.dev/docs/apps/build/authentication-authorization",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "JWT",
+          "GraphQL",
+          "REST",
+          "Approval",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "JWT": [
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ],
+        "Token": [
+          "https://shopify.dev/docs/api/admin-graphql/latest",
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://shopify.dev/docs/api/admin-graphql/latest",
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ],
+        "GraphQL": [
+          "https://shopify.dev/docs/api/admin-graphql/latest",
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ],
+        "REST": [
+          "https://shopify.dev/docs/api/admin-graphql/latest",
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://shopify.dev/docs/apps/build/authentication-authorization"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 42,
+    "app": "WooCommerce",
+    "seed": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "pages": [
+      {
+        "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://woocommerce.com/document/woocommerce-rest-api/"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://woocommerce.com/document/woocommerce-rest-api/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 43,
+    "app": "BigCommerce",
+    "seed": "https://developer.bigcommerce.com/docs/start/authentication",
+    "pages": [
+      {
+        "url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic",
+          "JWT",
+          "GraphQL",
+          "REST",
+          "Plan",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "GraphQL",
+          "REST",
+          "Plan",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts"
+        ],
+        "JWT": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts"
+        ],
+        "Token": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts"
+        ],
+        "GraphQL": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ],
+        "MCP": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ],
+        "REST": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ],
+        "Plan": [
+          "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+          "https://docs.bigcommerce.com/developer/api-reference/graphql/b2b/b2b-graphql/mutations/authorization"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 44,
+    "app": "Salesforce Commerce Cloud",
+    "seed": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "pages": [
+      {
+        "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+        "status": "HTTP 403",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 45,
+    "app": "Magento (Adobe Commerce)",
+    "seed": "https://developer.adobe.com/commerce/webapi/get-started/",
+    "pages": [
+      {
+        "url": "https://developer.adobe.com/commerce/webapi/get-started/",
+        "status": "readable",
+        "signals": [
+          "GraphQL",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-oauth",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Token": [
+          "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-oauth"
+        ]
+      },
+      "interface": {
+        "GraphQL": [
+          "https://developer.adobe.com/commerce/webapi/get-started/"
+        ],
+        "REST": [
+          "https://developer.adobe.com/commerce/webapi/get-started/",
+          "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-oauth"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 46,
+    "app": "Squarespace",
+    "seed": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "pages": [
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://developers.squarespace.com/mcp/overview",
+        "status": "readable",
+        "signals": [
+          "REST",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+        ],
+        "OAuth2": [
+          "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+        ],
+        "Token": [
+          "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://developers.squarespace.com/mcp/overview"
+        ],
+        "REST": [
+          "https://developers.squarespace.com/mcp/overview"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developers.squarespace.com/mcp/overview"
+        ],
+        "Plan": [
+          "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 47,
+    "app": "Ecwid",
+    "seed": "https://docs.ecwid.com/api-reference/",
+    "pages": [
+      {
+        "url": "https://docs.ecwid.com/api-reference",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://docs.ecwid.com/api-reference/rest-api/rest-api-error-codes",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://docs.ecwid.com/api-reference"
+        ],
+        "Token": [
+          "https://docs.ecwid.com/api-reference/rest-api/rest-api-error-codes"
+        ]
+      },
+      "interface": {
+        "REST": [
+          "https://docs.ecwid.com/api-reference",
+          "https://docs.ecwid.com/api-reference/rest-api/rest-api-error-codes"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 48,
+    "app": "Gumroad",
+    "seed": "https://gumroad.com/api",
+    "pages": [
+      {
+        "url": "https://gumroad.com/api",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 49,
+    "app": "Amazon Selling Partner",
+    "seed": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+    "pages": [
+      {
+        "url": "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview",
+        "status": "readable",
+        "signals": [
+          "GraphQL",
+          "Sandbox",
+          "Plan",
+          "Approval"
+        ]
+      },
+      {
+        "url": "https://developer-docs.amazon/sp-api/reference/welcome-to-api-references",
+        "status": "readable",
+        "signals": [
+          "Sandbox",
+          "Plan",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "GraphQL": [
+          "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview",
+          "https://developer-docs.amazon/sp-api/reference/welcome-to-api-references"
+        ],
+        "Plan": [
+          "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview",
+          "https://developer-docs.amazon/sp-api/reference/welcome-to-api-references"
+        ],
+        "Sandbox": [
+          "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview",
+          "https://developer-docs.amazon/sp-api/reference/welcome-to-api-references"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 50,
+    "app": "fanbasis",
+    "seed": "https://fanbasis.com/",
+    "pages": [
+      {
+        "url": "https://fanbasis.com/",
+        "status": "URLError",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 51,
+    "app": "DataForSEO",
+    "seed": "https://docs.dataforseo.com/v3/",
+    "pages": [
+      {
+        "url": "https://docs.dataforseo.com/v3/",
+        "status": "readable",
+        "signals": [
+          "REST",
+          "Sandbox",
+          "Approval"
+        ]
+      },
+      {
+        "url": "https://docs.dataforseo.com/v3/appendix/sandbox/",
+        "status": "readable",
+        "signals": [
+          "Sandbox",
+          "Approval"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "REST": [
+          "https://docs.dataforseo.com/v3/"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.dataforseo.com/v3/",
+          "https://docs.dataforseo.com/v3/appendix/sandbox/"
+        ],
+        "Sandbox": [
+          "https://docs.dataforseo.com/v3/",
+          "https://docs.dataforseo.com/v3/appendix/sandbox/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 52,
+    "app": "SE Ranking",
+    "seed": "https://seranking.com/api.html",
+    "pages": [
+      {
+        "url": "https://seranking.com/api.html",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST",
+          "Plan",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://seranking.com/mcp.html",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Plan",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://seranking.com/api.html",
+          "https://seranking.com/mcp.html"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://seranking.com/mcp.html"
+        ],
+        "MCP": [
+          "https://seranking.com/api.html",
+          "https://seranking.com/mcp.html"
+        ],
+        "REST": [
+          "https://seranking.com/api.html"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://seranking.com/api.html",
+          "https://seranking.com/mcp.html"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 53,
+    "app": "Ahrefs",
+    "seed": "https://docs.ahrefs.com/docs/api/reference/introduction",
+    "pages": [
+      {
+        "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "REST",
+          "Plan",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.ahrefs.com/en/api/docs/introduction",
+          "https://docs.ahrefs.com/en/mcp/docs/introduction"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://docs.ahrefs.com/en/mcp/docs/introduction"
+        ],
+        "REST": [
+          "https://docs.ahrefs.com/en/api/docs/introduction",
+          "https://docs.ahrefs.com/en/mcp/docs/introduction"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.ahrefs.com/en/api/docs/introduction",
+          "https://docs.ahrefs.com/en/mcp/docs/introduction"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 54,
+    "app": "MrScraper",
+    "seed": "https://docs.mrscraper.com/",
+    "pages": [
+      {
+        "url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "status": "readable",
+        "signals": [
+          "Plan",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.mrscraper.com/docs/api/overview",
+        "status": "readable",
+        "signals": [
+          "REST"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "CLI": [
+          "https://docs.mrscraper.com/docs/getting-started/overview"
+        ],
+        "MCP": [
+          "https://docs.mrscraper.com/docs/getting-started/overview"
+        ],
+        "REST": [
+          "https://docs.mrscraper.com/docs/api/overview"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.mrscraper.com/docs/getting-started/overview"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 55,
+    "app": "Apify",
+    "seed": "https://docs.apify.com/api/v2",
+    "pages": [
+      {
+        "url": "https://docs.apify.com/api/v2",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.apify.com/api/v2/actor-oauth-connections-get",
+        "status": "readable",
+        "signals": [
+          "Plan",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.apify.com/api/v2"
+        ],
+        "Token": [
+          "https://docs.apify.com/api/v2"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.apify.com/api/v2",
+          "https://docs.apify.com/api/v2/actor-oauth-connections-get"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.apify.com/api/v2/actor-oauth-connections-get"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 56,
+    "app": "Firecrawl",
+    "seed": "https://docs.firecrawl.dev/api-reference/introduction",
+    "pages": [
+      {
+        "url": "https://docs.firecrawl.dev/api-reference/introduction",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "Sandbox",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.firecrawl.dev/api-reference/v2-introduction",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "Sandbox",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.firecrawl.dev/api-reference/introduction",
+          "https://docs.firecrawl.dev/api-reference/v2-introduction"
+        ],
+        "JWT": [
+          "https://docs.firecrawl.dev/api-reference/introduction",
+          "https://docs.firecrawl.dev/api-reference/v2-introduction"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.firecrawl.dev/api-reference/introduction",
+          "https://docs.firecrawl.dev/api-reference/v2-introduction"
+        ],
+        "MCP": [
+          "https://docs.firecrawl.dev/api-reference/introduction",
+          "https://docs.firecrawl.dev/api-reference/v2-introduction"
+        ]
+      },
+      "access": {
+        "Sandbox": [
+          "https://docs.firecrawl.dev/api-reference/introduction",
+          "https://docs.firecrawl.dev/api-reference/v2-introduction"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 57,
+    "app": "Bright Data",
+    "seed": "https://docs.brightdata.com/api-reference/introduction",
+    "pages": [
+      {
+        "url": "https://docs.brightdata.com/api-reference/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "REST",
+          "Approval",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.brightdata.com/products/mcp-server/overview",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT",
+          "REST",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.brightdata.com/api-reference/authentication",
+          "https://docs.brightdata.com/products/mcp-server/overview"
+        ],
+        "JWT": [
+          "https://docs.brightdata.com/api-reference/authentication",
+          "https://docs.brightdata.com/products/mcp-server/overview"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.brightdata.com/api-reference/authentication",
+          "https://docs.brightdata.com/products/mcp-server/overview"
+        ],
+        "MCP": [
+          "https://docs.brightdata.com/products/mcp-server/overview"
+        ],
+        "REST": [
+          "https://docs.brightdata.com/api-reference/authentication",
+          "https://docs.brightdata.com/products/mcp-server/overview"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.brightdata.com/api-reference/authentication"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 58,
+    "app": "Sherlock",
+    "seed": "https://github.com/sherlock-project/sherlock",
+    "pages": [
+      {
+        "url": "https://github.com/sherlock-project/sherlock",
+        "status": "readable",
+        "signals": [
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "CLI": [
+          "https://github.com/sherlock-project/sherlock"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 59,
+    "app": "Waterfall.io",
+    "seed": "https://waterfall.io/",
+    "pages": [
+      {
+        "url": "https://www.waterfall.io/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://www.waterfall.io/"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://www.waterfall.io/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 60,
+    "app": "Clay",
+    "seed": "https://university.clay.com/docs/http-api-integration",
+    "pages": [
+      {
+        "url": "https://university.clay.com/docs/http-api-integration",
+        "status": "HTTP 404",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 61,
+    "app": "GitHub",
+    "seed": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "pages": [
+      {
+        "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic",
+          "JWT",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.github.com/en/rest/apps/oauth-applications",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic",
+          "REST",
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+          "https://docs.github.com/en/rest/apps/oauth-applications"
+        ],
+        "JWT": [
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"
+        ],
+        "Token": [
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+          "https://docs.github.com/en/rest/apps/oauth-applications"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"
+        ],
+        "REST": [
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+          "https://docs.github.com/en/rest/apps/oauth-applications"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.github.com/en/rest/apps/oauth-applications"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 62,
+    "app": "Vercel",
+    "seed": "https://vercel.com/docs/rest-api",
+    "pages": [
+      {
+        "url": "https://vercel.com/docs/rest-api",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST",
+          "Sandbox",
+          "Plan",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://vercel.com/docs/rest-api"
+        ],
+        "Token": [
+          "https://vercel.com/docs/rest-api"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://vercel.com/docs/rest-api"
+        ],
+        "REST": [
+          "https://vercel.com/docs/rest-api"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://vercel.com/docs/rest-api"
+        ],
+        "Sandbox": [
+          "https://vercel.com/docs/rest-api"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 63,
+    "app": "Netlify",
+    "seed": "https://docs.netlify.com/api/get-started/",
+    "pages": [
+      {
+        "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "REST",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+        ],
+        "OAuth2": [
+          "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+        ],
+        "Token": [
+          "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+        ],
+        "REST": [
+          "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 64,
+    "app": "Cloudflare",
+    "seed": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+    "pages": [
+      {
+        "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "GraphQL",
+          "REST",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "GraphQL",
+          "REST",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ],
+        "OAuth2": [
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ],
+        "Token": [
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ],
+        "GraphQL": [
+          "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ],
+        "MCP": [
+          "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ],
+        "REST": [
+          "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+          "https://developers.cloudflare.com/fundamentals/oauth/create-an-oauth-client/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 65,
+    "app": "Supabase",
+    "seed": "https://supabase.com/docs/reference/api/introduction",
+    "pages": [
+      {
+        "url": "https://supabase.com/docs/reference/api/introduction",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "GraphQL",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://supabase.com/docs/reference/api/v1-oauth-authorize-project-claim",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "GraphQL",
+          "REST",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://supabase.com/docs/reference/api/introduction",
+          "https://supabase.com/docs/reference/api/v1-oauth-authorize-project-claim"
+        ],
+        "OAuth2": [
+          "https://supabase.com/docs/reference/api/introduction"
+        ],
+        "Token": [
+          "https://supabase.com/docs/reference/api/introduction"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://supabase.com/docs/reference/api/introduction",
+          "https://supabase.com/docs/reference/api/v1-oauth-authorize-project-claim"
+        ],
+        "GraphQL": [
+          "https://supabase.com/docs/reference/api/introduction",
+          "https://supabase.com/docs/reference/api/v1-oauth-authorize-project-claim"
+        ],
+        "REST": [
+          "https://supabase.com/docs/reference/api/introduction",
+          "https://supabase.com/docs/reference/api/v1-oauth-authorize-project-claim"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 66,
+    "app": "Neo4j",
+    "seed": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+    "pages": [
+      {
+        "url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Basic",
+          "GraphQL",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+        ],
+        "Token": [
+          "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+        ],
+        "GraphQL": [
+          "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 67,
+    "app": "Snowflake",
+    "seed": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+    "pages": [
+      {
+        "url": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "JWT",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.snowflake.com/en/developer-guide/sql-api/reference",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "JWT",
+          "REST",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "JWT": [
+          "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+          "https://docs.snowflake.com/en/developer-guide/sql-api/reference"
+        ],
+        "Token": [
+          "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+          "https://docs.snowflake.com/en/developer-guide/sql-api/reference"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+          "https://docs.snowflake.com/en/developer-guide/sql-api/reference"
+        ],
+        "REST": [
+          "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+          "https://docs.snowflake.com/en/developer-guide/sql-api/reference"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 68,
+    "app": "MongoDB Atlas",
+    "seed": "https://mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+    "pages": [
+      {
+        "url": "https://www.mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "GraphQL",
+          "REST"
+        ]
+      },
+      {
+        "url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "GraphQL"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://www.mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+          "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+        ],
+        "OAuth2": [
+          "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+        ],
+        "Token": [
+          "https://www.mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+          "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+        ]
+      },
+      "interface": {
+        "GraphQL": [
+          "https://www.mongodb.com/docs/atlas/api/atlas-admin-api-ref/",
+          "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+        ],
+        "REST": [
+          "https://www.mongodb.com/docs/atlas/api/atlas-admin-api-ref/"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 69,
+    "app": "Datadog",
+    "seed": "https://docs.datadoghq.com/api/latest/authentication/",
+    "pages": [
+      {
+        "url": "https://docs.datadoghq.com/api/latest/authentication/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/scopes/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Plan",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.datadoghq.com/api/latest/authentication/"
+        ],
+        "OAuth2": [
+          "https://docs.datadoghq.com/api/latest/authentication/",
+          "https://docs.datadoghq.com/api/latest/scopes/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.datadoghq.com/api/latest/authentication/",
+          "https://docs.datadoghq.com/api/latest/scopes/"
+        ],
+        "MCP": [
+          "https://docs.datadoghq.com/api/latest/authentication/",
+          "https://docs.datadoghq.com/api/latest/scopes/"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.datadoghq.com/api/latest/scopes/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 70,
+    "app": "Sentry",
+    "seed": "https://docs.sentry.io/api/auth/",
+    "pages": [
+      {
+        "url": "https://docs.sentry.io/api/auth/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Basic",
+          "Sandbox",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.sentry.io/api/",
+        "status": "readable",
+        "signals": [
+          "Sandbox",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.sentry.io/api/auth/"
+        ],
+        "Basic": [
+          "https://docs.sentry.io/api/auth/"
+        ],
+        "OAuth2": [
+          "https://docs.sentry.io/api/auth/"
+        ],
+        "Token": [
+          "https://docs.sentry.io/api/auth/"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.sentry.io/api/auth/",
+          "https://docs.sentry.io/api/"
+        ]
+      },
+      "access": {
+        "Sandbox": [
+          "https://docs.sentry.io/api/auth/",
+          "https://docs.sentry.io/api/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 71,
+    "app": "Notion",
+    "seed": "https://developers.notion.com/docs/authorization",
+    "pages": [
+      {
+        "url": "https://developers.notion.com/guides/authorization/overview",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Basic",
+          "JWT",
+          "REST",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://developers.notion.com/guides/mcp/enterprise-managed-authorization",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "JWT",
+          "Plan",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.notion.com/guides/authorization/overview"
+        ],
+        "Basic": [
+          "https://developers.notion.com/guides/authorization/overview"
+        ],
+        "JWT": [
+          "https://developers.notion.com/guides/authorization/overview",
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ],
+        "OAuth2": [
+          "https://developers.notion.com/guides/authorization/overview",
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ],
+        "Token": [
+          "https://developers.notion.com/guides/authorization/overview",
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.notion.com/guides/authorization/overview",
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ],
+        "MCP": [
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ],
+        "REST": [
+          "https://developers.notion.com/guides/authorization/overview"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://developers.notion.com/guides/mcp/enterprise-managed-authorization"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 72,
+    "app": "Airtable",
+    "seed": "https://airtable.com/developers/web/api/authentication",
+    "pages": [
+      {
+        "url": "https://airtable.com/developers/web/api/authentication",
+        "status": "readable",
+        "signals": []
+      },
+      {
+        "url": "https://airtable.com/developers/web/api/authentication.md",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://airtable.com/developers/web/api/authentication.md"
+        ],
+        "Token": [
+          "https://airtable.com/developers/web/api/authentication.md"
+        ]
+      },
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 73,
+    "app": "Linear",
+    "seed": "https://linear.app/developers/graphql",
+    "pages": [
+      {
+        "url": "https://linear.app/developers/graphql",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "GraphQL"
+        ]
+      },
+      {
+        "url": "https://linear.app/developers/oauth-2-0-authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Basic",
+          "GraphQL"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://linear.app/developers/graphql"
+        ],
+        "Basic": [
+          "https://linear.app/developers/oauth-2-0-authentication"
+        ],
+        "OAuth2": [
+          "https://linear.app/developers/graphql",
+          "https://linear.app/developers/oauth-2-0-authentication"
+        ],
+        "Token": [
+          "https://linear.app/developers/graphql",
+          "https://linear.app/developers/oauth-2-0-authentication"
+        ]
+      },
+      "interface": {
+        "GraphQL": [
+          "https://linear.app/developers/graphql",
+          "https://linear.app/developers/oauth-2-0-authentication"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 74,
+    "app": "Jira",
+    "seed": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "pages": [
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 75,
+    "app": "Asana",
+    "seed": "https://developers.asana.com/docs/authentication",
+    "pages": [
+      {
+        "url": "https://developers.asana.com/docs/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Sandbox",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://developers.asana.com/docs/developer-sandbox",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "Sandbox",
+          "Approval",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "OAuth2": [
+          "https://developers.asana.com/docs/authentication"
+        ],
+        "Token": [
+          "https://developers.asana.com/docs/authentication",
+          "https://developers.asana.com/docs/developer-sandbox"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.asana.com/docs/authentication",
+          "https://developers.asana.com/docs/developer-sandbox"
+        ],
+        "MCP": [
+          "https://developers.asana.com/docs/authentication",
+          "https://developers.asana.com/docs/developer-sandbox"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developers.asana.com/docs/authentication",
+          "https://developers.asana.com/docs/developer-sandbox"
+        ],
+        "Sandbox": [
+          "https://developers.asana.com/docs/authentication",
+          "https://developers.asana.com/docs/developer-sandbox"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 76,
+    "app": "Monday.com",
+    "seed": "https://developer.monday.com/api-reference/docs/authentication",
+    "pages": [
+      {
+        "url": "https://developer.monday.com/api-reference/docs/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "GraphQL",
+          "Sandbox",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "GraphQL",
+          "Sandbox",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ],
+        "OAuth2": [
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ],
+        "Token": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ],
+        "GraphQL": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ],
+        "MCP": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ]
+      },
+      "access": {
+        "Sandbox": [
+          "https://developer.monday.com/api-reference/docs/authentication",
+          "https://developer.monday.com/api-reference/docs/control-mcp-access-with-oauth-app"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 77,
+    "app": "ClickUp",
+    "seed": "https://developer.clickup.com/docs/authentication",
+    "pages": [
+      {
+        "url": "https://developer.clickup.com/docs/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.clickup.com/docs/authentication",
+          "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+        ],
+        "OAuth2": [
+          "https://developer.clickup.com/docs/authentication",
+          "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+        ],
+        "Token": [
+          "https://developer.clickup.com/docs/authentication",
+          "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://developer.clickup.com/docs/authentication",
+          "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 78,
+    "app": "Coda",
+    "seed": "https://coda.io/developers/apis/v1",
+    "pages": [
+      {
+        "url": "https://docs.superhuman.com/developers/apis/v1",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 79,
+    "app": "Smartsheet",
+    "seed": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+    "pages": [
+      {
+        "url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "REST",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+        "status": "readable",
+        "signals": [
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+        ],
+        "OAuth2": [
+          "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+        ],
+        "Token": [
+          "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+        ],
+        "MCP": [
+          "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+          "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+        ],
+        "REST": [
+          "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 80,
+    "app": "Harvest",
+    "seed": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "pages": [
+      {
+        "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "Token",
+          "Basic"
+        ]
+      },
+      {
+        "url": "https://help.getharvest.com/api-v2/authentication-api/",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Basic": [
+          "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+        ],
+        "OAuth2": [
+          "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+        ],
+        "Token": [
+          "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+        ]
+      },
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 81,
+    "app": "Stripe",
+    "seed": "https://docs.stripe.com/api/authentication",
+    "pages": [
+      {
+        "url": "https://docs.stripe.com/api/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "Basic",
+          "Plan"
+        ]
+      },
+      {
+        "url": "https://docs.stripe.com/api/three-d-secure/authentication",
+        "status": "readable",
+        "signals": [
+          "Plan"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.stripe.com/api/authentication"
+        ],
+        "Basic": [
+          "https://docs.stripe.com/api/authentication"
+        ],
+        "Token": [
+          "https://docs.stripe.com/api/authentication"
+        ]
+      },
+      "interface": {},
+      "access": {
+        "Plan": [
+          "https://docs.stripe.com/api/authentication",
+          "https://docs.stripe.com/api/three-d-secure/authentication"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 82,
+    "app": "Plaid",
+    "seed": "https://plaid.com/docs/sandbox/",
+    "pages": [
+      {
+        "url": "https://plaid.com/docs/sandbox/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "Sandbox",
+          "Plan",
+          "Approval",
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://plaid.com/docs/api/sandbox/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "Sandbox",
+          "Plan",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://plaid.com/docs/sandbox/",
+          "https://plaid.com/docs/api/sandbox/"
+        ],
+        "Token": [
+          "https://plaid.com/docs/sandbox/",
+          "https://plaid.com/docs/api/sandbox/"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://plaid.com/docs/sandbox/",
+          "https://plaid.com/docs/api/sandbox/"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://plaid.com/docs/sandbox/"
+        ],
+        "Plan": [
+          "https://plaid.com/docs/sandbox/",
+          "https://plaid.com/docs/api/sandbox/"
+        ],
+        "Sandbox": [
+          "https://plaid.com/docs/sandbox/",
+          "https://plaid.com/docs/api/sandbox/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 83,
+    "app": "Binance",
+    "seed": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/request-security",
+    "pages": [
+      {
+        "url": "https://developers.binance.com/en/docs/products/spot/rest-api#request-security",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 84,
+    "app": "Paygent Connect",
+    "seed": "https://docs.nmi.com/",
+    "pages": [
+      {
+        "url": "https://docs.nmi.com/",
+        "status": "readable",
+        "signals": [
+          "Sandbox"
+        ]
+      },
+      {
+        "url": "https://docs.nmi.com/reference/getting-started",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "Sandbox",
+          "Plan",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.nmi.com/reference/getting-started"
+        ],
+        "Token": [
+          "https://docs.nmi.com/reference/getting-started"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://docs.nmi.com/reference/getting-started"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.nmi.com/reference/getting-started"
+        ],
+        "Plan": [
+          "https://docs.nmi.com/reference/getting-started"
+        ],
+        "Sandbox": [
+          "https://docs.nmi.com/",
+          "https://docs.nmi.com/reference/getting-started"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 85,
+    "app": "iPayX",
+    "seed": "https://ipayx.ai/docs",
+    "pages": [
+      {
+        "url": "https://www.ipayx.ai/docs",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 86,
+    "app": "QuickBooks",
+    "seed": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+    "pages": [
+      {
+        "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 87,
+    "app": "Xero",
+    "seed": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "pages": [
+      {
+        "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 88,
+    "app": "Brex",
+    "seed": "https://developer.brex.com/",
+    "pages": [
+      {
+        "url": "https://developer.brex.com/",
+        "status": "readable",
+        "signals": [
+          "REST"
+        ]
+      },
+      {
+        "url": "https://developer.brex.com/docs/mcp",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "Approval",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developer.brex.com/docs/mcp"
+        ],
+        "OAuth2": [
+          "https://developer.brex.com/docs/mcp"
+        ],
+        "Token": [
+          "https://developer.brex.com/docs/mcp"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://developer.brex.com/docs/mcp"
+        ],
+        "REST": [
+          "https://developer.brex.com/"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://developer.brex.com/docs/mcp"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 89,
+    "app": "Ramp",
+    "seed": "https://docs.ramp.com/developer-api/v1/guides/authentication",
+    "pages": [
+      {
+        "url": "https://docs.ramp.com/developer-api/v1/guides/authentication",
+        "status": "readable",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 90,
+    "app": "PitchBook",
+    "seed": "https://pitchbook.com/products/data-feed",
+    "pages": [
+      {
+        "url": "https://pitchbook.com/products/data-feed",
+        "status": "HTTP 403",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 91,
+    "app": "NotebookLM",
+    "seed": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "pages": [
+      {
+        "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+        "status": "readable",
+        "signals": [
+          "Token",
+          "REST",
+          "Plan",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "Token": [
+          "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+        ],
+        "REST": [
+          "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 92,
+    "app": "Otter AI",
+    "seed": "https://help.otter.ai/",
+    "pages": [
+      {
+        "url": "https://help.otter.ai/",
+        "status": "HTTP 403",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 93,
+    "app": "Fathom",
+    "seed": "https://developers.fathom.ai/",
+    "pages": [
+      {
+        "url": "https://developers.fathom.ai/",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "JWT"
+        ]
+      },
+      {
+        "url": "https://developers.fathom.ai/mcp-docs",
+        "status": "readable",
+        "signals": [
+          "JWT",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://developers.fathom.ai/"
+        ],
+        "JWT": [
+          "https://developers.fathom.ai/",
+          "https://developers.fathom.ai/mcp-docs"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://developers.fathom.ai/mcp-docs"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 94,
+    "app": "Consensus",
+    "seed": "https://consensus.app/",
+    "pages": [
+      {
+        "url": "https://consensus.app/",
+        "status": "sparse",
+        "signals": []
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {},
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 95,
+    "app": "Reducto",
+    "seed": "https://docs.reducto.ai/",
+    "pages": [
+      {
+        "url": "https://docs.reducto.ai/",
+        "status": "readable",
+        "signals": [
+          "REST",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.reducto.ai/mcp-server",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "REST",
+          "MCP",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.reducto.ai/mcp-server"
+        ],
+        "Token": [
+          "https://docs.reducto.ai/mcp-server"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.reducto.ai/",
+          "https://docs.reducto.ai/mcp-server"
+        ],
+        "MCP": [
+          "https://docs.reducto.ai/",
+          "https://docs.reducto.ai/mcp-server"
+        ],
+        "REST": [
+          "https://docs.reducto.ai/",
+          "https://docs.reducto.ai/mcp-server"
+        ]
+      },
+      "access": {}
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 96,
+    "app": "Devin",
+    "seed": "https://docs.devin.ai/api-reference/overview",
+    "pages": [
+      {
+        "url": "https://docs.devin.ai/api-reference/overview",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "JWT",
+          "REST",
+          "Plan",
+          "Approval",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://docs.devin.ai/api-reference/authentication",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "Token",
+          "JWT",
+          "Plan",
+          "Approval",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ],
+        "JWT": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ],
+        "Token": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ],
+        "REST": [
+          "https://docs.devin.ai/api-reference/overview"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ],
+        "Plan": [
+          "https://docs.devin.ai/api-reference/overview",
+          "https://docs.devin.ai/api-reference/authentication"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 97,
+    "app": "higgsfield",
+    "seed": "https://higgsfield.ai/cli",
+    "pages": [
+      {
+        "url": "https://higgsfield.ai/cli",
+        "status": "readable",
+        "signals": [
+          "API key",
+          "MCP",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://higgsfield.ai/mcp",
+        "status": "readable",
+        "signals": [
+          "Approval",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://higgsfield.ai/cli"
+        ]
+      },
+      "interface": {
+        "CLI": [
+          "https://higgsfield.ai/cli",
+          "https://higgsfield.ai/mcp"
+        ],
+        "MCP": [
+          "https://higgsfield.ai/cli"
+        ]
+      },
+      "access": {
+        "Approval": [
+          "https://higgsfield.ai/mcp"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 98,
+    "app": "Mermaid CLI",
+    "seed": "https://github.com/mermaid-js/mermaid-cli",
+    "pages": [
+      {
+        "url": "https://github.com/mermaid-js/mermaid-cli",
+        "status": "readable",
+        "signals": [
+          "Sandbox",
+          "CLI"
+        ]
+      },
+      {
+        "url": "https://github.com/mermaid-js/mermaid-cli/blob/master/docs/linux-sandbox-issue.md",
+        "status": "readable",
+        "signals": [
+          "Sandbox",
+          "CLI"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "CLI": [
+          "https://github.com/mermaid-js/mermaid-cli",
+          "https://github.com/mermaid-js/mermaid-cli/blob/master/docs/linux-sandbox-issue.md"
+        ]
+      },
+      "access": {
+        "Sandbox": [
+          "https://github.com/mermaid-js/mermaid-cli",
+          "https://github.com/mermaid-js/mermaid-cli/blob/master/docs/linux-sandbox-issue.md"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 99,
+    "app": "YouTube Transcript",
+    "seed": "https://transcriptapi.com/docs",
+    "pages": [
+      {
+        "url": "https://transcriptapi.com/docs/",
+        "status": "readable",
+        "signals": [
+          "MCP"
+        ]
+      },
+      {
+        "url": "https://transcriptapi.com/docs/mcp/",
+        "status": "readable",
+        "signals": [
+          "OAuth2",
+          "API key",
+          "Token",
+          "REST",
+          "Plan",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {
+        "API key": [
+          "https://transcriptapi.com/docs/mcp/"
+        ],
+        "OAuth2": [
+          "https://transcriptapi.com/docs/mcp/"
+        ],
+        "Token": [
+          "https://transcriptapi.com/docs/mcp/"
+        ]
+      },
+      "interface": {
+        "MCP": [
+          "https://transcriptapi.com/docs/",
+          "https://transcriptapi.com/docs/mcp/"
+        ],
+        "REST": [
+          "https://transcriptapi.com/docs/mcp/"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://transcriptapi.com/docs/mcp/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  },
+  {
+    "id": 100,
+    "app": "Grain",
+    "seed": "https://grain.com/",
+    "pages": [
+      {
+        "url": "https://grain.com/",
+        "status": "readable",
+        "signals": [
+          "Plan",
+          "MCP"
+        ]
+      }
+    ],
+    "candidates": {
+      "auth": {},
+      "interface": {
+        "MCP": [
+          "https://grain.com/"
+        ]
+      },
+      "access": {
+        "Plan": [
+          "https://grain.com/"
+        ]
+      }
+    },
+    "requires_review": [
+      "plan eligibility",
+      "production permission",
+      "toolkit verdict"
+    ]
+  }
+]

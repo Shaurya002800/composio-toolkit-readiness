@@ -1,0 +1,18 @@
+{
+  "seed": 48152,
+  "selection": "One uniformly sampled assignment ID from each of the ten categories, in assignment order",
+  "ids": [
+    9,
+    20,
+    25,
+    32,
+    42,
+    58,
+    65,
+    73,
+    85,
+    92
+  ],
+  "baseline_commit": "ff70bb1",
+  "field": "One concrete access or authentication claim per app"
+}

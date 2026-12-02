@@ -114,9 +114,12 @@ def assemble(apps, hypotheses, evidence, review):
         final["auth"] = final["auth"].split(",")
         final["sources"] = captures
         final["signals"] = matches
-        final["evidence_status"] = "Targeted review" if edited else (
-            "Documentation retrieved" if good_sources else "Needs source review"
-        )
+        if not good_sources:
+            final["evidence_status"] = "Needs source review"
+        elif edited:
+            final["evidence_status"] = "Targeted review"
+        else:
+            final["evidence_status"] = "Documentation retrieved"
         final["auth_signal"] = any(auth in matches for auth in final["auth"])
         final["document_signals"] = {
             "auth_candidates": [term for term in matches if term in {"OAuth2", "API key", "Token", "Basic", "JWT"}],

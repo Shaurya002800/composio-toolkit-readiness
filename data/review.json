@@ -8,11 +8,12 @@
   },
   "31": {
     "auth": "OAuth2",
-    "blocker": "Google retired developer tokens on September 9, 2026. API access level now belongs to the Google Cloud project."
+    "blocker": "Google’s migration guide says the September 2026 change retired developer tokens. Enable the API in a Cloud project for test access. Production requires an appropriate project access level.",
+    "mcp": "Official Google Ads MCP"
   },
   "41": {
-    "mcp": "Shop MCP for storefronts",
-    "blocker": "Use a development store for Admin API work. Shop MCP covers storefront workflows. The general Shopify MCP is listed as unavailable."
+    "mcp": "Official Shop MCP for buyer-facing actions",
+    "blocker": "Develop merchant operations against the GraphQL Admin API in a development store. Shop MCP covers buyer actions. Shopify’s separate merchant-facing MCP is documented as unavailable."
   },
   "42": {
     "blocker": "Use a local WordPress installation with WooCommerce and generate REST keys. HTTPS supports Basic transport."
@@ -40,7 +41,9 @@
     "mcp": "Official Cloudflare MCP servers"
   },
   "65": {
-    "mcp": "Official Supabase MCP"
+    "mcp": "Official Supabase MCP",
+    "surface": "Separate Data API for project tables and Management API for project administration.",
+    "blocker": "The Data API uses a project API key and user context where applicable. For the Management API, use a personal access token or OAuth. Start with read-only scope."
   },
   "66": {
     "mcp": "Official Neo4j MCP"
@@ -52,7 +55,8 @@
     "mcp": "Official Notion MCP"
   },
   "73": {
-    "mcp": "Official Linear MCP"
+    "mcp": "Official Linear MCP",
+    "blocker": "Use a personal API key for a private pilot. Use OAuth2 for a distributed integration."
   },
   "74": {
     "mcp": "Official Atlassian Rovo MCP"
@@ -67,7 +71,8 @@
     "mcp": "Official Stripe MCP"
   },
   "82": {
-    "blocker": "Sandbox supports test Items. Production access must be requested separately in the dashboard."
+    "blocker": "Sandbox credentials work only with test Items. Request production access separately. Plaid’s documentation MCP is distinct from transacting with customer financial data.",
+    "mcp": "Official Plaid MCP for documentation"
   },
   "91": {
     "description": "Enterprise research assistant for source-based notebooks",
@@ -104,8 +109,8 @@
   },
   "85": {
     "description": "Foreign exchange verification and spread audit",
-    "surface": "Vendor describes FX verification. Developer endpoint and authentication remain unconfirmed in retrieved text.",
-    "blocker": "Request endpoint and credential details for the FX Audit API and MCP before classifying readiness."
+    "surface": "Vendor describes FX verification and lists an API and MCP. Retrieved pages do not establish how to authenticate or call a specific endpoint.",
+    "blocker": "Request endpoint and credential details. Keep entitlement and protocol unresolved until the vendor docs provide them."
   },
   "94": {
     "auth": "API key",
@@ -113,5 +118,39 @@
     "mcp": "Official Consensus MCP",
     "surface": "REST search API and MCP for research papers",
     "blocker": "The account dashboard issues API keys. API and MCP calls share a subscription-based pool. Verify free-tier quota."
+  },
+  "9": {
+    "blocker": "The request guide documents a Copper API key plus token-owner email. Check entitlement and OAuth registration for an external integration."
+  },
+  "20": {
+    "access": "Admin",
+    "verdict": "Conditional",
+    "blocker": "A Gladly admin grants API User permission, after which the user can create a token. Gladly separately provisions a customer sandbox."
+  },
+  "25": {
+    "auth": "API key",
+    "access": "Free",
+    "surface": "HTTP add-on API for messages and reactions, plus vendor MCP.",
+    "mcp": "Official Pumble MCP",
+    "verdict": "Pilot",
+    "blocker": "Install the API add-on in a test workspace, then generate a scoped credential. Verify available actions before expanding beyond a pilot."
+  },
+  "40": {
+    "blocker": "Create a scoped SendGrid API key. Confirm current trial availability and verify the sender in a test account before sending."
+  },
+  "87": {
+    "mcp": "Official Xero remote MCP",
+    "blocker": "Xero documents OAuth2 for the Accounting API. Use a demo organization to verify scopes and confirm development and distribution limits."
+  },
+  "86": {
+    "mcp": "Official Intuit local QuickBooks Online MCP",
+    "blocker": "Register an Intuit app and authorize a sandbox company through OAuth 2.0. Production setup has separate callback and approval requirements."
+  },
+  "48": {
+    "verdict": "Research",
+    "blocker": "The official API page returned no readable text. Confirm active credential issuance, documentation and supported actions before proposing a pilot."
+  },
+  "50": {
+    "blocker": "Official website retrieval did not establish a developer API, and similarly named businesses are not evidence. Request the exact developer portal or partner documentation."
   }
 }
